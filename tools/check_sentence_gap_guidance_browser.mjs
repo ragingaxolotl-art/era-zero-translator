@@ -9,7 +9,7 @@ const {chromium}=await import(process.env.DBA_PLAYWRIGHT?pathToFileURL(process.e
 const a=JSON.parse(await fs.readFile(new URL('../pages/data/index.json',import.meta.url)));
 const browser=await chromium.launch({headless:true,...(process.env.DBA_CHROME?{executablePath:process.env.DBA_CHROME}:{})});
 const report={site,timestamp:new Date().toISOString(),cases:[],downloads:[],stale:[]};
-const cases=[['Both workers waited.','pair',null],['Three workers waited.','quantity',null],['The box is very heavy.','degree',null],['The gate was still closed.','continues',null],['Three workers zorbled the box.','quantity','zorbled'],['The lamp is very glimmerwise.','degree','glimmerwise']];
+const cases=[['Both workers waited.','pair',null],['Three workers waited.','quantity',null],['Three programs waited.','quantity',null],['Three files zorbled the box.','quantity','zorbled'],['The box is very heavy.','degree',null],['The gate was still closed.','continues',null],['Three workers zorbled the box.','quantity','zorbled'],['The lamp is very glimmerwise.','degree','glimmerwise']];
 const add=p=>p.getByRole('button',{name:'Add to song',exact:true}).filter({visible:true});
 async function translate(page,text){await page.locator('#sourceInput').fill(text);await page.locator('#analyzeButton').click();await page.waitForFunction(()=>!document.getElementById('analyzeButton').disabled);}
 try{

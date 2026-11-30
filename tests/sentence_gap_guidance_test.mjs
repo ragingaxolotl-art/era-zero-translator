@@ -21,6 +21,14 @@ for(const text of ['Three workers zorbled the box.','Both workers glorp the box.
  const r=inspect(text),verb=r.term_coverage.find(v=>['zorbled','glorp'].includes(v.term));
  assert.equal(verb.status,'unresolved_semantic');assert.equal(verb.semantic_kind,'verb');assert(r.sentence_gap);
 }
+for(const text of ['Three programs waited.','Three files zorbled the box.']){
+ const original={...analyzeEnglish(text,a),complete_sentence_unavailable:true};
+ const result=sentenceGapGuidance(original),noun=original.term_coverage[1];
+ assert(result.sentence_gap,text);
+ assert.deepEqual(result.term_coverage[1],{...noun,semantic_kind:null},'Existing noun meanings, targets and choices remain available');
+ assert(result.term_coverage[0].unscored_scope);
+ if(text.includes('zorbled'))assert.equal(result.term_coverage.find(v=>v.term==='zorbled').status,'unresolved_semantic');
+}
 for(const [text,word] of [['The box is very heavy.','very'],['The gate was still closed.','still'],['The lamp is very glimmerwise.','very']]){
  const r=inspect(text);assert(r.sentence_gap);assert(r.term_coverage.find(v=>v.term===word).unscored_scope);
  assert.equal(r.term_coverage.find(v=>v.term===word).status,'function_word');
