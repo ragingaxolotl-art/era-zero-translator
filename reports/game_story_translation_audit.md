@@ -6,8 +6,8 @@ Status: **PASS**
 - Checks failed: **0**
 - Phrase cases: **69**
 - Prevalidated Cyber Pet intents: **13**
-- Canonically renderable generalized/direct predicates: **52**
-- Honest vocabulary-gap phrases: **11**
+- Canonically renderable generalized/direct predicates: **53**
+- Honest vocabulary-gap phrases: **10**
 - Phrases blocked by unknown semantic content: **3**
 - Phrases preserving one or more noun labels: **25**
 - Canonical root changes: **0**
@@ -55,7 +55,7 @@ Status: **PASS**
 | Danger is near. | MOV:210 | danger:canonical, is:function_word, near:canonical | no | PASS |
 | I am happy. | CMP:c58b38d03fab27880ac3e1f0 | i:participant_reference, am:function_word, happy:canonical | no | PASS |
 | I am sad. | CMP:d54499d2989fa97349e8e23d | i:participant_reference, am:function_word, sad:canonical | no | PASS |
-| I am angry. | anger_affect | i:participant_reference, am:function_word, angry:documented_gap | no | PASS |
+| I am angry. | CMP:cb08e472d5553618f3c93a4b | i:participant_reference, am:function_word, angry:canonical | no | PASS |
 | I am scared. | fear_affect | i:participant_reference, am:function_word, scared:documented_gap | no | PASS |
 | I love you. | affection_or_preference | i:participant_reference, love:canonical, you:participant_reference | no | PASS |
 | I want the toy. | desire | i:participant_reference, want:documented_gap, the:function_word, toy:documented_gap | no | PASS |

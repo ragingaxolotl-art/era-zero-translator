@@ -20,15 +20,15 @@ source corpus preserved separately with immutable source IDs
 
 ## PASS — approved compounds
 
-126 approved definitions
+128 approved definitions
 
 ## PASS — complete sense options
 
-324 atomic labels / 126 compound labels
+324 atomic labels / 128 compound labels
 
 ## PASS — complete lexical targets
 
-450 unique direct targets
+452 unique direct targets
 
 ## PASS — 11 explicit gaps
 

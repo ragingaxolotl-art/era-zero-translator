@@ -2,10 +2,10 @@
 
 - Result: **PASS**
 - Canonical atoms unchanged: **324**
-- Approved compounds unchanged: **126**
-- Existing indexed senses unchanged: **616**
-- Noncanonical plain-English mappings: **450**
-- Plain labels ranking their intended target first: **450/450**
+- Approved compounds unchanged: **128**
+- Existing indexed senses unchanged: **620**
+- Noncanonical plain-English mappings: **452**
+- Plain labels ranking their intended target first: **452/452**
 - Bare ambiguous “send” auto-resolved: **no**
 
 ## Phrase probes

@@ -81,13 +81,19 @@ try{
    }
    for(const word of ['angered','mad','annoyed','frustrated']){
     const text='I am '+word+'.';await translate(page,text);assert.equal(await add(page).count(),0);
-    await page.locator('#phraseCoverage details.partial-word-details > summary').click();
-    const card=page.locator('.phrase-term').filter({has:page.getByRole('combobox',{name:'Meaning match for '+word,exact:true})});
-    assert((await card.textContent()).includes('documented vocabulary gap'),text);
-    assert((await card.locator('select option:checked').textContent()).includes('A meaning still missing from the dictionary'),text);
+    if(word==='angered'){
+     await page.locator('#phraseCoverage details.partial-word-details > summary').click();
+     const card=page.locator('.phrase-term').filter({has:page.getByRole('combobox',{name:'Meaning match for '+word,exact:true})});
+     assert((await card.textContent()).includes('documented vocabulary gap'),text);
+     assert((await card.locator('select option:checked').textContent()).includes('A meaning still missing from the dictionary'),text);
+    }else{
+     assert((await page.locator('#decisionSummary').innerText()).includes('Missing definition'),text);
+     assert((await page.locator('#candidateList').innerText()).includes(word),text);
+     assert(await page.getByRole('link',{name:'Find or build this meaning',exact:true}).isVisible());
+    }
     report.wordGaps.push({width,text,status:'pass'});
    }
-   await translate(page,'I am angry.');
+   await translate(page,'Nora is very angry.');
    await page.locator('#phraseCoverage details.partial-word-details > summary').click();
    const angryChoice=page.getByRole('combobox',{name:'Meaning match for angry',exact:true});
    assert((await angryChoice.locator('option:checked').textContent()).includes('Feels anger; actual wrongdoing and aggression are not asserted'));
