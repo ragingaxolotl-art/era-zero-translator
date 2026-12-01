@@ -78,7 +78,7 @@ document = {
   "roots" => root_records,
   "senses" => sense_records
 }
-EraZeroValidation.write("lexicon/lexical_pos_audit.yaml", YAML.dump(document))
+EraZeroValidation.write("lexicon/lexical_pos_audit.yaml", YAML.dump(document).gsub(/^([ \t]*target_id:) +$/, '\1'))
 
 verbs = sense_records.select { |sense| %w[verb verb_phrase].include?(sense.fetch("part_of_speech")) }
 report = <<~MARKDOWN

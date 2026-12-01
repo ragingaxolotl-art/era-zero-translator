@@ -4,12 +4,12 @@ metadata:
   version: 1.0.0
   status: canonical_gate4e
   atom_entries: 324
-  compound_entries: 124
-  total_entries: 448
+  compound_entries: 126
+  total_entries: 450
   scope: Auditable synchronic derivation and authority provenance; no invented natural-language
     ancestry.
   atomic_lexicon_fingerprint: a6b9e2a49fe2123bc80fec8f44b7287e3e0ff79f5ef316e34dc86c1466a4eb28
-  compound_dictionary_fingerprint: f04b4aa64601aaad7712ae31321a0dfb8ae6cb7264bbb2d0c4dc6ea3476440dd
+  compound_dictionary_fingerprint: '091d1b4e4b48893cf96c04999f36565e74bdcc025efbae0f5238f09719768dc0'
 principles:
   synchronic_not_fictional: Era Zero forms are engineered encodings. The table records
     actual construction rules and approval history rather than inventing ancestors
@@ -18812,6 +18812,85 @@ entries:
     approval_date: '2026-11-15'
   historical_claim: No English calque history is asserted. The English title labels
     the approved compositional graph.
+- etymology_id: ETY:639c8ea143aa3e540ce14480
+  target_type: compound
+  target_id: CMP:3b516d312d103e8fdf372983
+  status: canonical
+  english_label: productive cause of consciously felt fear
+  english_label_status: indexing_gloss_not_identity
+  formation_type: explicit_conventional_graph_specialization
+  head:
+    node_id: h
+    kind: root
+    target_id: ORI:211
+  components:
+  - node_id: q-fear
+    kind: compound_ref
+    compound_id: CMP:c3f2bafbd6b9f7374885936e
+    definition_version: 1.0.0
+  - node_id: s-cause
+    kind: slot
+    slot_name: cause
+    slot_type: entity
+  - node_id: h
+    kind: root
+    root_id: ORI:211
+  relations:
+  - type: qualifies
+    from: q-fear
+    to: h
+  - type: fills_role
+    from: s-cause
+    to: h
+    role: cause
+  semantic_derivation:
+    invariant_definition: A cause productively brings about the bound experiencer's
+      consciously felt fear. The exact fear dependency supplies that same experiencer's
+      felt orientation toward perceived threat, without asserting real danger. ORI:211
+      supplies the operative dependence of this fear on the cause's contribution;
+      this explicit convention makes that contribution causally productive rather
+      than merely correlated or a necessary background. The cause need not be the
+      feared object, a conscious agent, intentional or dangerous. No direct contact,
+      mechanism, intensity, avoidance behavior or duration is asserted. The causal
+      contribution and felt result remain together inside the event's ordered scopes.
+    rule: The explicit head supplies the category; qualifies edges narrow it; fills_role
+      edges bind typed participants; no component loses its canonical meaning. The
+      explicit conventional definition adds a separately identified commitment not
+      entailed by that graph.
+    conventional_meaning:
+      profile: EZLEX-1
+      sense_key: caused_felt_fear
+      sound_code: 93
+      added_definition: A cause productively brings about the bound experiencer's
+        consciously felt fear. The exact fear dependency supplies that same experiencer's
+        felt orientation toward perceived threat, without asserting real danger. ORI:211
+        supplies the operative dependence of this fear on the cause's contribution;
+        this explicit convention makes that contribution causally productive rather
+        than merely correlated or a necessary background. The cause need not be the
+        feared object, a conscious agent, intentional or dangerous. No direct contact,
+        mechanism, intensity, avoidance behavior or duration is asserted. The causal
+        contribution and felt result remain together inside the event's ordered scopes.
+      excludes:
+      - A cause is present or precedes the feeling without producing it
+      - An actual dangerous stimulus inferred from a subjective fear
+      - The causal stimulus automatically identified as the feared object
+      - A commanded, possible or negated causal episode asserted as accomplished
+  identity_derivation:
+    architecture_version: '1.0'
+    canonical_format: EZC-JSON-1
+    content_digest: 3b516d312d103e8fdf372983e54f45313030b9f515e5872c7e5f90b5fe35d2b8
+    compound_id_rule: CMP plus the first 24 lowercase hexadecimal digits of the semantic-payload
+      SHA-256 digest
+  surface_derivation: Qualifiers precede their targets with no gap; typed arguments
+    use role register and short-gap binding; runtime state is occurrence metadata
+    and is not etymology. EZLEX-1 ternary frames identify the conventional meaning
+    around its exact compound scope.
+  provenance:
+    authority: gate4b_reviewed_compound
+    record: migrations/fear_conditions_2026_12_01.yaml
+    approval_date: '2026-12-01'
+  historical_claim: No English calque history is asserted. The English title labels
+    the approved compositional graph.
 - etymology_id: ETY:3d34d7918dbf6349554cd588
   target_type: compound
   target_id: CMP:3c13b9c619d95f1c40ea5da5
@@ -23247,6 +23326,68 @@ entries:
     authority: gate4b_reviewed_compound
     record: migrations/custody_acquisition_2026_11_04.yaml
     approval_date: '2026-11-04'
+  historical_claim: No English calque history is asserted. The English title labels
+    the approved compositional graph.
+- etymology_id: ETY:537fb8e16437439a7b8fcf76
+  target_type: compound
+  target_id: CMP:c3f2bafbd6b9f7374885936e
+  status: canonical
+  english_label: consciously felt fear
+  english_label_status: indexing_gloss_not_identity
+  formation_type: explicit_conventional_graph_specialization
+  head:
+    node_id: h
+    kind: compound_ref
+    target_id: CMP:6c9e3042a361ccae6ecf5980
+  components:
+  - node_id: h
+    kind: compound_ref
+    compound_id: CMP:6c9e3042a361ccae6ecf5980
+    definition_version: 1.0.0
+  relations: []
+  semantic_derivation:
+    invariant_definition: 'The bound experiencer consciously feels fear: an emotional
+      felt orientation toward a perceived threat. The perceived threat can be mistaken,
+      imagined or unspecified; no actual danger or damage is asserted. This state
+      does not by itself establish a true belief, a wish to escape, avoidance behavior,
+      intensity, onset, cause, diagnosis or absence of other feelings. A specified
+      feared object is a separate relationship. Polite hedging, an impersonal risk
+      estimate and caution without felt fear are excluded.'
+    rule: The explicit head supplies the category; qualifies edges narrow it; fills_role
+      edges bind typed participants; no component loses its canonical meaning. The
+      explicit conventional definition adds a separately identified commitment not
+      entailed by that graph.
+    conventional_meaning:
+      profile: EZLEX-1
+      sense_key: felt_fear
+      sound_code: 92
+      added_definition: 'The bound experiencer consciously feels fear: an emotional
+        felt orientation toward a perceived threat. The perceived threat can be mistaken,
+        imagined or unspecified; no actual danger or damage is asserted. This state
+        does not by itself establish a true belief, a wish to escape, avoidance behavior,
+        intensity, onset, cause, diagnosis or absence of other feelings. A specified
+        feared object is a separate relationship. Polite hedging, an impersonal risk
+        estimate and caution without felt fear are excluded.'
+      excludes:
+      - Objective danger or damage without felt fear
+      - Mere representation, caution or risk calculation without the feeling
+      - A specified feared object, actual hazard, intention or avoidance inferred
+        from the feeling
+      - Polite afraid-that hedging or fear-to/that complements
+  identity_derivation:
+    architecture_version: '1.0'
+    canonical_format: EZC-JSON-1
+    content_digest: c3f2bafbd6b9f7374885936eef4e482640c60e7f10aa2d42a6491f6a7a8ca171
+    compound_id_rule: CMP plus the first 24 lowercase hexadecimal digits of the semantic-payload
+      SHA-256 digest
+  surface_derivation: Qualifiers precede their targets with no gap; typed arguments
+    use role register and short-gap binding; runtime state is occurrence metadata
+    and is not etymology. EZLEX-1 ternary frames identify the conventional meaning
+    around its exact compound scope.
+  provenance:
+    authority: gate4b_reviewed_compound
+    record: migrations/fear_conditions_2026_12_01.yaml
+    approval_date: '2026-12-01'
   historical_claim: No English calque history is asserted. The English title labels
     the approved compositional graph.
 - etymology_id: ETY:7c4a8c5039929b09ae51c3df

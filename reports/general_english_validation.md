@@ -4,10 +4,10 @@ Status: **PASS — CORE TRANSLATOR PIPELINE CANONICAL**
 
 - Checks passed: **16**
 - Checks failed: **0**
-- Indexed senses: **608**
+- Indexed senses: **614**
 - Analysis fixtures: **13**
 - Resolution fixtures: **4**
-- Exact-lemma sense recall: **608/608**
+- Exact-lemma sense recall: **614/614**
 - Silent first-match selection: **no**
 - Next authorized gate: **glyph and audio**
 

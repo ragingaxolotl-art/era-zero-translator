@@ -9256,3 +9256,167 @@ reviews:
     decision: 'rejected: semantic substitution'
   recommendation: approve explicit_retention_commitment
   confidence: high
+- compound_id: CMP:c3f2bafbd6b9f7374885936e
+  display_title: consciously felt fear
+  current_choice_reason: reviews/fear_conditions_2026_12_01.md; scores are author
+    judgments, not measured accuracy or independent validation.
+  candidates:
+  - candidate_id: explicit_felt_or_causal_convention
+    direction: Reuse the exact felt foundation with bound participants and an audible
+      added distinction.
+    scores:
+      atomicity: 9
+      address_fit: 10
+      family_fit: 10
+      neighbor_separation: 9
+      cross_family_separation: 9
+      compound_usefulness: 10
+      everyday_language_coverage: 8
+      technical_coverage: 10
+    total: 75
+    decision: winner
+    graph:
+      semantic_head: h
+      nodes:
+      - node_id: h
+        kind: compound_ref
+        compound_id: CMP:6c9e3042a361ccae6ecf5980
+        definition_version: 1.0.0
+      edges: []
+      conventional_meaning:
+        profile: EZLEX-1
+        sense_key: felt_fear
+        sound_code: 92
+        added_definition: 'The bound experiencer consciously feels fear: an emotional
+          felt orientation toward a perceived threat. The perceived threat can be
+          mistaken, imagined or unspecified; no actual danger or damage is asserted.
+          This state does not by itself establish a true belief, a wish to escape,
+          avoidance behavior, intensity, onset, cause, diagnosis or absence of other
+          feelings. A specified feared object is a separate relationship. Polite hedging,
+          an impersonal risk estimate and caution without felt fear are excluded.'
+        excludes:
+        - Objective danger or damage without felt fear
+        - Mere representation, caution or risk calculation without the feeling
+        - A specified feared object, actual hazard, intention or avoidance inferred
+          from the feeling
+        - Polite afraid-that hedging or fear-to/that complements
+  - candidate_id: danger_or_harm_alias
+    direction: Actual danger and damage do not entail fear; fear does not entail actual
+      danger.
+    scores:
+      atomicity: 8
+      address_fit: 9
+      family_fit: 9
+      neighbor_separation: 2
+      cross_family_separation: 3
+      compound_usefulness: 4
+      everyday_language_coverage: 3
+      technical_coverage: 4
+    total: 42
+    decision: 'rejected: subjective and objective meanings differ'
+  - candidate_id: unmarked_root_or_runtime
+    direction: Neither generic representation nor runtime state supplies the felt
+      quality or productive causal relation.
+    scores:
+      atomicity: 2
+      address_fit: 3
+      family_fit: 3
+      neighbor_separation: 1
+      cross_family_separation: 2
+      compound_usefulness: 2
+      everyday_language_coverage: 2
+      technical_coverage: 2
+    total: 17
+    decision: 'rejected: missing meaning'
+  recommendation: approve explicit_felt_or_causal_convention
+  confidence: high
+- compound_id: CMP:3b516d312d103e8fdf372983
+  display_title: productive cause of consciously felt fear
+  current_choice_reason: reviews/fear_conditions_2026_12_01.md; scores are author
+    judgments, not measured accuracy or independent validation.
+  candidates:
+  - candidate_id: explicit_felt_or_causal_convention
+    direction: Reuse the exact felt foundation with bound participants and an audible
+      added distinction.
+    scores:
+      atomicity: 9
+      address_fit: 10
+      family_fit: 10
+      neighbor_separation: 9
+      cross_family_separation: 9
+      compound_usefulness: 10
+      everyday_language_coverage: 8
+      technical_coverage: 10
+    total: 75
+    decision: winner
+    graph:
+      semantic_head: h
+      nodes:
+      - node_id: q-fear
+        kind: compound_ref
+        compound_id: CMP:c3f2bafbd6b9f7374885936e
+        definition_version: 1.0.0
+      - node_id: s-cause
+        kind: slot
+        slot_name: cause
+        slot_type: entity
+      - node_id: h
+        kind: root
+        root_id: ORI:211
+      edges:
+      - type: qualifies
+        from: q-fear
+        to: h
+      - type: fills_role
+        from: s-cause
+        to: h
+        role: cause
+      conventional_meaning:
+        profile: EZLEX-1
+        sense_key: caused_felt_fear
+        sound_code: 93
+        added_definition: A cause productively brings about the bound experiencer's
+          consciously felt fear. The exact fear dependency supplies that same experiencer's
+          felt orientation toward perceived threat, without asserting real danger.
+          ORI:211 supplies the operative dependence of this fear on the cause's contribution;
+          this explicit convention makes that contribution causally productive rather
+          than merely correlated or a necessary background. The cause need not be
+          the feared object, a conscious agent, intentional or dangerous. No direct
+          contact, mechanism, intensity, avoidance behavior or duration is asserted.
+          The causal contribution and felt result remain together inside the event's
+          ordered scopes.
+        excludes:
+        - A cause is present or precedes the feeling without producing it
+        - An actual dangerous stimulus inferred from a subjective fear
+        - The causal stimulus automatically identified as the feared object
+        - A commanded, possible or negated causal episode asserted as accomplished
+  - candidate_id: danger_or_harm_alias
+    direction: Actual danger and damage do not entail fear; fear does not entail actual
+      danger.
+    scores:
+      atomicity: 8
+      address_fit: 9
+      family_fit: 9
+      neighbor_separation: 2
+      cross_family_separation: 3
+      compound_usefulness: 4
+      everyday_language_coverage: 3
+      technical_coverage: 4
+    total: 42
+    decision: 'rejected: subjective and objective meanings differ'
+  - candidate_id: unmarked_root_or_runtime
+    direction: Neither generic representation nor runtime state supplies the felt
+      quality or productive causal relation.
+    scores:
+      atomicity: 2
+      address_fit: 3
+      family_fit: 3
+      neighbor_separation: 1
+      cross_family_separation: 2
+      compound_usefulness: 2
+      everyday_language_coverage: 2
+      technical_coverage: 2
+    total: 17
+    decision: 'rejected: missing meaning'
+  recommendation: approve explicit_felt_or_causal_convention
+  confidence: high

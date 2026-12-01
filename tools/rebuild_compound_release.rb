@@ -22,6 +22,11 @@ compounds=dictionary.fetch('entries')
 ids=compounds.map { |c| c.fetch('compound_id') }
 abort 'Duplicate compound identities' unless ids.uniq.length==ids.length
 EraZeroCompoundConventions.validate!(compounds)
+everyday=JSON.parse(File.read(File.join(V::ROOT,'lexicon/everyday_choices.json')))
+compounds.each do |entry|
+  label=everyday[entry.fetch('compound_id')]
+  abort "Missing readable compound label: #{entry.fetch('display_title')}" unless label.is_a?(String) && label.strip.length>5 && !label.include?(entry.fetch('compound_id'))
+end
 compounds.each do |entry|
   payload=EraZeroCompoundConventions.semantic_payload(entry)
   hash=V.fingerprint(payload)
