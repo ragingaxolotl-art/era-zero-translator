@@ -1,0 +1,13 @@
+# Retained memory — paused checkpoint, November 30, 2026
+
+The new remember reading reuses the exact canonical MIN:010 definition: a mental representation of a distinct target persisting across cognitive episodes. An ordinary-language choice distinguishes retaining that representation from the existing recall transition. Recall keeps its earlier meaning. No root, compound, sound code or runtime meaning was added or changed; one English sense was added.
+
+Implementation checkpoint: 13705257759fe03805e01f850924aae7b5bafc12 on codex/retained-memory-1130. This change is not published. The user requested a pause while this work was in progress.
+
+The [focused checks](retained_memory_2026_11_30/focused-tests.txt) pass 75 independently decoded melody/chord cases, including eight combinations chosen after initial implementation. They cover participants, reference, ordered scopes, requirements, quantification, questions, conditionals and runtime 0/1/2. Twenty-four earlier recall performances retain their exact melody and chord hashes. The [dictionary pins](retained_memory_2026_11_30/dictionary-pins.txt) preserve 607 previous senses, all 324 roots and all 124 compounds. The resulting indexed sense count is 608.
+
+The [local primary browser check](retained_memory_2026_11_30/browser-primary.json) passes 27 layouts, 18 actual decoded exports, six alternate-meaning rejections, nine unsupported-construction checks, three keyboard cases, 27 stale-input checks and nine queue removals. Widths are 320, 390 and 768. This is Chromium evidence, not physical Safari or recorded-audio recovery. Retained and recalled readings differ in the recovered predicate; no original English or hidden semantic graph is supplied to the MIDI decoder.
+
+Before publication, integrate the already verified grammar-guidance report commit e8048d5 (its runtime source is already the base), regenerate the document catalog, run the clean full regression and release checks, integrate Lore and verify both local and public exports. The original frozen-intention audit has not been rerun against this memory change. Its last verified totals remain 28 matching meanings, three appropriately unresolved cases and 27 unsupported meanings. The full translator remains unfinished.
+
+Separately, grammar-guidance PR39 is merged in both repositories. Deployment runs 46541090969 (primary) and 46541307034 (Lore) were already running when the user asked to pause. Their final status and live-browser verification must be checked on resumption. Prior local guidance evidence is archived at reports/sentence_gap_guidance_2026_11_30 in the guidance branch.
