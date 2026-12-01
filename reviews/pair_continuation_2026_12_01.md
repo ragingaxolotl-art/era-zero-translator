@@ -1,0 +1,13 @@
+# Continuing states of a contextual pair
+
+Both gates stayed closed quantifies the existing continuing-closure predicate over each member of the contextually identified pair. Reuse the pair domain first, then the approved stay/remain compound and its existing condition sound. No new dictionary meaning, compound, root or grammar frame is needed.
+
+The all-quantifier ranges over the pair members; the condition belongs to the member bound as bearer within each evaluation. A felt condition has that same member as experiencer, and a contextual physical condition has that same member as its material bearer. This is not one collective feeling or one unidentified gate. The pair remains a presupposed two-member context under questions and negation. Each member's continuation is evaluated in the relevant contextual interval; no later endpoint is added.
+
+Reuse existing ordered tense, modality, requirement and negative scope. Both gates did not remain closed must still ask whether each failed to remain closed or not every member remained closed. Not both keeps the latter reading without discarding the pair. The same state continues is still an explicit meaning choice for copular still. Negative continuation, continuation of a possibility, and other unsupported still readings remain unscored.
+
+Admit one continuing-state predicate over one pair, including existing canonical conditions, contextual physical dimensions and a saved adjective with exactly one independently bound bearer. A saved recursive adjective keeps its existing definition and participant links; the music listener requires that shared library. A private adjective needing another participant stays unresolved, because shared versus separate participants has not been decided. Saved verb preferences cannot revert to a built-in verb.
+
+Keep/stay/remain are not interchangeable: a caused keep construction needs an additional actor and remains outside this pair scope. Described or owned pair restrictions, transitive pairs, dates, linked clauses, until with a quantified left clause and counted continuing states remain separate work. Runtime 0/1/2 stays independent of pair size, continuation, truth and tense.
+
+Acceptance: frozen earlier performances and all prior frames stay exact; new nouns, conditions, scope, question, negative and runtime contrasts independently recover in both arrangements; saved recursive bearer definitions survive the same round trip; invalid condition/role/participant bindings fail; whole-line browser choices and exports agree on both sites. Passing these checks is not full English or recorded-audio completion.
