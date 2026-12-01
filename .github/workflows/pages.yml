@@ -41,10 +41,14 @@ jobs:
           node tests/ordinary_quantifiers_test.mjs
           node tests/story_requirements_test.mjs
           node tests/browser_loading_test.mjs
+          node tests/startup_recovery_test.mjs
           node tests/sentence_gap_guidance_test.mjs
           node tests/retained_memory_test.mjs
           node tests/required_feelings_test.mjs
           node tests/continuing_states_test.mjs
+          node tests/anger_conditions_test.mjs
+          node tests/anger_word_context_test.mjs
+          ruby tests/anger_conditions_pins_test.rb
           node tests/fear_conditions_test.mjs
           node tests/contextual_word_gap_test.mjs
           node tests/reduced_temporal_test.mjs

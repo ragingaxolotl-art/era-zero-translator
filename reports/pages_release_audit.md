@@ -5,9 +5,9 @@ Status: **PASS**
 - Checks passed: **13062**
 - Checks failed: **0**
 - Canonical resolution variants: **6285**
-- Indexed senses: **616**
+- Indexed senses: **620**
 - Directly resolvable targets: **419**
-- Open-slot compounds excluded from standalone static templates: **31**
+- Open-slot compounds excluded from standalone static templates: **33**
 - SVG/MIDI verification: **byte-for-byte against the Ruby canonical generator**
 - EZB-1 integrity and corruption rejection: **verified**
 

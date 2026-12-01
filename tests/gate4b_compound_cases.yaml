@@ -2,7 +2,7 @@
 metadata:
   title: Gate 4B dictionary conformance and routing cases
   version: 1.0.0
-  approved_entries: 126
+  approved_entries: 128
 accepted:
 - case_id: arrival_back_at_a_prior_position
   compound_id: CMP:0808e01be62b7fac873ee324
@@ -129,6 +129,9 @@ accepted:
   expected: valid_approved_entry
 - case_id: completed_commitment_of_information_to_retention
   compound_id: CMP:505546d39d163ed4150830f3
+  expected: valid_approved_entry
+- case_id: productive_cause_of_consciously_felt_anger
+  compound_id: CMP:51775eb8e0e1b2d768d7820d
   expected: valid_approved_entry
 - case_id: completed_carrying-mediated_custody_delivery
   compound_id: CMP:5200738177777915abb3f42e
@@ -321,6 +324,9 @@ accepted:
   expected: valid_approved_entry
 - case_id: material_hazard
   compound_id: CMP:cb0812face56f90b7ba139c5
+  expected: valid_approved_entry
+- case_id: consciously_felt_anger
+  compound_id: CMP:cb08e472d5553618f3c93a4b
   expected: valid_approved_entry
 - case_id: physical_region_exterior_relation
   compound_id: CMP:cc6d19387b62013464e0e850

@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "matching_exports": 16,
+  "primary_merge": "6b2f8282062fe7b0ef4eec61f761dca964d49313",
+  "primary_deployment": 46677424225,
+  "lore_merge": "c39efa383252332e14fc7b53ff718e9b036ab290",
+  "lore_deployment": 46677802727,
+  "public_load_attempts": {
+    "public-primary": [
+      {
+        "width": 320,
+        "attempt": 1,
+        "httpErrors": [],
+        "ready": true
+      },
+      {
+        "width": 390,
+        "attempt": 1,
+        "httpErrors": [],
+        "ready": true
+      },
+      {
+        "width": 768,
+        "attempt": 1,
+        "httpErrors": [],
+        "ready": true
+      }
+    ],
+    "public-lore": [
+      {
+        "width": 320,
+        "attempt": 1,
+        "httpErrors": [],
+        "ready": true
+      },
+      {
+        "width": 390,
+        "attempt": 1,
+        "httpErrors": [],
+        "ready": true
+      },
+      {
+        "width": 768,
+        "attempt": 1,
+        "httpErrors": [],
+        "ready": true
+      }
+    ]
+  },
+  "initial_loading_failures_retained": true,
+  "diagnosed_http_503_modules": [
+    "delivery_decoder.mjs",
+    "reference_properties.mjs"
+  ],
+  "loading_recovery_followup": "Inline module-error recovery is implemented and locally tested in the following anger/startup branch; not yet published."
+}

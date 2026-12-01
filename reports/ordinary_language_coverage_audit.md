@@ -6,9 +6,9 @@ Status: **PASS**
 - Existing game/story phrases: **69**
 - Lore performance turns: **22**
 - Total audited phrases: **144**
-- Canonical roots / indexed and profile senses: **324 / 664**
+- Canonical roots / indexed and profile senses: **324 / 668**
 - Automatic single-target readings: **1** (not full sentence translations)
-- Phrases with documented gaps: **27**
+- Phrases with documented gaps: **26**
 - Phrases with unresolved predicates/descriptors: **20**
 - Assertion failures: **0**
 
@@ -22,7 +22,7 @@ It checks conservative lexical routing and word-level classifications over three
 |---|---:|---:|---:|---:|---:|
 | care | 13 | 0 | 7 | 2 | 0 |
 | computer | 21 | 0 | 0 | 6 | 3 |
-| game_story | 69 | 1 | 15 | 3 | 5 |
+| game_story | 69 | 1 | 14 | 3 | 5 |
 | lore | 22 | 0 | 3 | 4 | 2 |
 | motion | 7 | 0 | 1 | 2 | 3 |
 | story | 12 | 0 | 1 | 3 | 3 |
@@ -66,7 +66,6 @@ These require either a defensible reviewed surface route to an existing meaning,
 | play | 1 |
 | game | 1 |
 | friend | 1 |
-| angry | 1 |
 | play | 1 |
 | ate | 1 |
 | drink | 1 |
@@ -173,7 +172,7 @@ These require either a defensible reviewed surface route to an existing meaning,
 | game_story / game_story | Danger is near. | MOV:210 | no | danger:canonical, near:canonical | PASS |
 | game_story / game_story | I am happy. | CMP:c58b38d03fab27880ac3e1f0 | no | happy:canonical | PASS |
 | game_story / game_story | I am sad. | CMP:d54499d2989fa97349e8e23d | no | sad:canonical | PASS |
-| game_story / game_story | I am angry. | anger_affect | no | angry:documented_gap | PASS |
+| game_story / game_story | I am angry. | CMP:cb08e472d5553618f3c93a4b | no | angry:canonical | PASS |
 | game_story / game_story | I am scared. | fear_affect | no | scared:documented_gap | PASS |
 | game_story / game_story | I love you. | affection_or_preference | no | love:canonical | PASS |
 | game_story / game_story | I want the toy. | desire | no | want:documented_gap, toy:documented_gap | PASS |
@@ -228,7 +227,7 @@ These require either a defensible reviewed surface route to an existing meaning,
 
 ## Review decisions
 
-- Preserve the 324 canonical roots and 126 approved compounds. Corpus frequency alone does not establish a meaning.
+- Preserve the 324 canonical roots and 128 approved compounds. Corpus frequency alone does not establish a meaning.
 - Keep broad and unsupported readings marked as gaps. The sentence composer covers specific felt moods, desires and drinking constructions.
 - Treat data deletion, waiting, crossing, return, and program execution as structural/IR routes until complete templates and role binding exist.
 - Treat `pick up`, `back up`, file opening/saving/copying, and other unrepresented predicates as semantic gaps, never phonemic nouns.
