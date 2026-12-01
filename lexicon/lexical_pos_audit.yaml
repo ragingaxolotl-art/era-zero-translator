@@ -5,21 +5,21 @@ metadata:
   status: noncanonical_metadata_complete
   canonical_semantic_changes: 0
   root_count: 324
-  indexed_sense_count: 616
+  indexed_sense_count: 620
   game_story_surface_sense_count: 48
-  total_audited_senses: 664
+  total_audited_senses: 668
   part_of_speech_counts:
-    adjective: 55
+    adjective: 56
     adverb: 2
     conjunction: 3
     grammar: 1
     interjection: 1
     noun: 32
-    noun_phrase: 342
+    noun_phrase: 344
     number: 1
     preposition: 2
     quantifier: 1
-    verb: 116
+    verb: 117
     verb_phrase: 108
   policy: English senses carry parts of speech; Era Zero roots retain address-derived
     semantic affordances and may support more than one English syntactic realization.
@@ -14143,6 +14143,48 @@ senses:
   fidelity: high
   controlled_input_allowed: false
   authority_layer: english_sense_index
+- sense_id: ENS:6204017fda6ba19cf1b5359c
+  lemma: anger
+  part_of_speech: verb
+  surface_forms:
+  - anger
+  - angers
+  - angered
+  - angering
+  route: compound
+  target_id: CMP:51775eb8e0e1b2d768d7820d
+  sense_key: caused_felt_anger
+  definition: A cause productively brings about the bound experiencer's consciously
+    felt anger. The exact anger dependency supplies that same experiencer's felt emotional
+    stance without asserting actual wrongdoing, harm or danger. ORI:211 supplies the
+    operative dependence of this anger on the cause's contribution; this explicit
+    convention makes that contribution causally productive rather than merely correlated
+    or a necessary background. The cause need not be the target of anger, a conscious
+    agent, intentional or blameworthy. No direct contact, mechanism, intensity, aggression
+    or duration is asserted. The causal contribution and felt result remain together
+    inside the event's ordered scopes.
+  fidelity: high
+  controlled_input_allowed: false
+  authority_layer: english_sense_index
+- sense_id: ENS:f8c4bbfd0ea2d4ba3c6e66db
+  lemma: angry
+  part_of_speech: adjective
+  surface_forms:
+  - angry
+  route: compound
+  target_id: CMP:cb08e472d5553618f3c93a4b
+  sense_key: felt_anger
+  definition: 'The bound experiencer consciously feels anger: a felt emotional stance
+    of protest or opposition toward a perceived offense, frustration or obstruction.
+    The appraisal can be mistaken, imagined, diffuse or unspecified; no actual wrongdoing,
+    harm or danger is asserted. This state does not by itself establish blame, aggression,
+    an action or intention, intensity, onset, duration, a diagnosis or absence of
+    other feelings. A specified target of anger is a separate relationship. Irritation
+    or frustration without felt anger, figurative angry weather and descriptions of
+    outward expression alone are excluded.'
+  fidelity: high
+  controlled_input_allowed: false
+  authority_layer: english_sense_index
 - sense_id: ENS:97ead269b05b1aa1bee7f31b
   lemma: another occurrence of a pattern
   part_of_speech: noun_phrase
@@ -15563,6 +15605,25 @@ senses:
   sense_key: canonical_atom_label
   definition: The self as presently conscious, aware, and mentally available.
   fidelity: authoritative
+  controlled_input_allowed: true
+  authority_layer: english_sense_index
+- sense_id: ENS:8fd50d6cf4dbe6a79212d7ff
+  lemma: consciously felt anger
+  part_of_speech: noun_phrase
+  surface_forms:
+  - consciously felt anger
+  route: compound
+  target_id: CMP:cb08e472d5553618f3c93a4b
+  sense_key: canonical_compound_label
+  definition: 'The bound experiencer consciously feels anger: a felt emotional stance
+    of protest or opposition toward a perceived offense, frustration or obstruction.
+    The appraisal can be mistaken, imagined, diffuse or unspecified; no actual wrongdoing,
+    harm or danger is asserted. This state does not by itself establish blame, aggression,
+    an action or intention, intensity, onset, duration, a diagnosis or absence of
+    other feelings. A specified target of anger is a separate relationship. Irritation
+    or frustration without felt anger, figurative angry weather and descriptions of
+    outward expression alone are excluded.'
+  fidelity: high
   controlled_input_allowed: true
   authority_layer: english_sense_index
 - sense_id: ENS:88ab975881c9c9d5fb78ea88
@@ -20764,6 +20825,26 @@ senses:
   definition: To preserve a population, lineage, or living system in a form capable
     of future restoration or development.
   fidelity: authoritative
+  controlled_input_allowed: true
+  authority_layer: english_sense_index
+- sense_id: ENS:b9dbd115edae42cc1cd038b8
+  lemma: productive cause of consciously felt anger
+  part_of_speech: noun_phrase
+  surface_forms:
+  - productive cause of consciously felt anger
+  route: compound
+  target_id: CMP:51775eb8e0e1b2d768d7820d
+  sense_key: canonical_compound_label
+  definition: A cause productively brings about the bound experiencer's consciously
+    felt anger. The exact anger dependency supplies that same experiencer's felt emotional
+    stance without asserting actual wrongdoing, harm or danger. ORI:211 supplies the
+    operative dependence of this anger on the cause's contribution; this explicit
+    convention makes that contribution causally productive rather than merely correlated
+    or a necessary background. The cause need not be the target of anger, a conscious
+    agent, intentional or blameworthy. No direct contact, mechanism, intensity, aggression
+    or duration is asserted. The causal contribution and felt result remain together
+    inside the event's ordered scopes.
+  fidelity: high
   controlled_input_allowed: true
   authority_layer: english_sense_index
 - sense_id: ENS:fcdaf30a404477743d2967eb

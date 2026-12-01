@@ -3,15 +3,15 @@ metadata:
   title: Era Zero Gate 4C English Concept and Sense Index
   version: 1.0.0
   status: canonical_core_release
-  sense_count: 616
-  lemma_count: 592
+  sense_count: 620
+  lemma_count: 596
   canonical_atom_senses: 324
-  canonical_compound_senses: 126
+  canonical_compound_senses: 128
   reviewed_high_frequency_senses: 84
   scope: Exact canonical labels plus a reviewed high-frequency polysemy and routing
     layer; not an exhaustive English dictionary.
   atomic_lexicon_fingerprint: a6b9e2a49fe2123bc80fec8f44b7287e3e0ff79f5ef316e34dc86c1466a4eb28
-  compound_dictionary_fingerprint: '091d1b4e4b48893cf96c04999f36565e74bdcc025efbae0f5238f09719768dc0'
+  compound_dictionary_fingerprint: c63c3038976ac6fd4bc1cd890fcf45d74008570dee0eb4dfd5d513db8095c768
   semantic_ir_started: false
   translator_started: false
 senses:
@@ -1014,6 +1014,64 @@ senses:
   confidence: high
   controlled_input_allowed: false
   provenance: Gate 4C reviewed routing
+- lemma: anger
+  part_of_speech: verb
+  sense_key: caused_felt_anger
+  route: compound
+  target_id: CMP:51775eb8e0e1b2d768d7820d
+  definition: A cause productively brings about the bound experiencer's consciously
+    felt anger. The exact anger dependency supplies that same experiencer's felt emotional
+    stance without asserting actual wrongdoing, harm or danger. ORI:211 supplies the
+    operative dependence of this anger on the cause's contribution; this explicit
+    convention makes that contribution causally productive rather than merely correlated
+    or a necessary background. The cause need not be the target of anger, a conscious
+    agent, intentional or blameworthy. No direct contact, mechanism, intensity, aggression
+    or duration is asserted. The causal contribution and felt result remain together
+    inside the event's ordered scopes.
+  sense_id: ENS:6204017fda6ba19cf1b5359c
+  display_form: anger
+  surface_forms:
+  - anger
+  - angers
+  - angered
+  - angering
+  selection_cues:
+  - The closed hatch angered Nora.
+  excluded_readings:
+  - A cause is present or precedes the feeling without producing it
+  - Actual wrongdoing inferred from subjective anger
+  - The cause automatically identified as the target of anger or a blameworthy agent
+  - A commanded, possible or negated causal episode asserted as accomplished
+  confidence: high
+  controlled_input_allowed: false
+  provenance: reviews/anger_conditions_2026_12_01.md
+- lemma: angry
+  part_of_speech: adjective
+  sense_key: felt_anger
+  route: compound
+  target_id: CMP:cb08e472d5553618f3c93a4b
+  definition: 'The bound experiencer consciously feels anger: a felt emotional stance
+    of protest or opposition toward a perceived offense, frustration or obstruction.
+    The appraisal can be mistaken, imagined, diffuse or unspecified; no actual wrongdoing,
+    harm or danger is asserted. This state does not by itself establish blame, aggression,
+    an action or intention, intensity, onset, duration, a diagnosis or absence of
+    other feelings. A specified target of anger is a separate relationship. Irritation
+    or frustration without felt anger, figurative angry weather and descriptions of
+    outward expression alone are excluded.'
+  sense_id: ENS:f8c4bbfd0ea2d4ba3c6e66db
+  display_form: angry
+  surface_forms:
+  - angry
+  selection_cues:
+  - Nora is angry.
+  excluded_readings:
+  - Actual wrongdoing or damage without consciously felt anger
+  - Irritation, frustration or expression alone without the feeling of anger
+  - A specified anger target, blame, aggression or intention inferred from the feeling
+  - Figurative angry weather or object-directed anger complements
+  confidence: high
+  controlled_input_allowed: false
+  provenance: reviews/anger_conditions_2026_12_01.md
 - lemma: another occurrence of a pattern
   part_of_speech: noun_phrase
   sense_key: canonical_compound_label
@@ -2920,6 +2978,32 @@ senses:
   confidence: authoritative
   controlled_input_allowed: true
   provenance: lexicon/atoms.yaml
+- lemma: consciously felt anger
+  part_of_speech: noun_phrase
+  sense_key: canonical_compound_label
+  route: compound
+  target_id: CMP:cb08e472d5553618f3c93a4b
+  definition: 'The bound experiencer consciously feels anger: a felt emotional stance
+    of protest or opposition toward a perceived offense, frustration or obstruction.
+    The appraisal can be mistaken, imagined, diffuse or unspecified; no actual wrongdoing,
+    harm or danger is asserted. This state does not by itself establish blame, aggression,
+    an action or intention, intensity, onset, duration, a diagnosis or absence of
+    other feelings. A specified target of anger is a separate relationship. Irritation
+    or frustration without felt anger, figurative angry weather and descriptions of
+    outward expression alone are excluded.'
+  sense_id: ENS:8fd50d6cf4dbe6a79212d7ff
+  display_form: consciously felt anger
+  selection_cues:
+  - exact approved compound label
+  - all component restrictions are intended
+  excluded_readings:
+  - Actual wrongdoing or damage without consciously felt anger; Irritation, frustration
+    or expression alone without the feeling of anger; A specified anger target, blame,
+    aggression or intention inferred from the feeling; Figurative angry weather or
+    object-directed anger complements
+  confidence: high
+  controlled_input_allowed: true
+  provenance: lexicon/compound_dictionary.yaml
 - lemma: consciously felt fear
   part_of_speech: noun_phrase
   sense_key: canonical_compound_label
@@ -9931,6 +10015,33 @@ senses:
   confidence: authoritative
   controlled_input_allowed: true
   provenance: lexicon/atoms.yaml
+- lemma: productive cause of consciously felt anger
+  part_of_speech: noun_phrase
+  sense_key: canonical_compound_label
+  route: compound
+  target_id: CMP:51775eb8e0e1b2d768d7820d
+  definition: A cause productively brings about the bound experiencer's consciously
+    felt anger. The exact anger dependency supplies that same experiencer's felt emotional
+    stance without asserting actual wrongdoing, harm or danger. ORI:211 supplies the
+    operative dependence of this anger on the cause's contribution; this explicit
+    convention makes that contribution causally productive rather than merely correlated
+    or a necessary background. The cause need not be the target of anger, a conscious
+    agent, intentional or blameworthy. No direct contact, mechanism, intensity, aggression
+    or duration is asserted. The causal contribution and felt result remain together
+    inside the event's ordered scopes.
+  sense_id: ENS:b9dbd115edae42cc1cd038b8
+  display_form: productive cause of consciously felt anger
+  selection_cues:
+  - exact approved compound label
+  - all component restrictions are intended
+  excluded_readings:
+  - A cause is present or precedes the feeling without producing it; Actual wrongdoing
+    inferred from subjective anger; The cause automatically identified as the target
+    of anger or a blameworthy agent; A commanded, possible or negated causal episode
+    asserted as accomplished
+  confidence: high
+  controlled_input_allowed: true
+  provenance: lexicon/compound_dictionary.yaml
 - lemma: productive cause of consciously felt fear
   part_of_speech: noun_phrase
   sense_key: canonical_compound_label
@@ -12138,6 +12249,20 @@ lemma_index:
     direct_target_count: 0
     routes:
     - grammar
+  anger:
+    sense_ids:
+    - ENS:6204017fda6ba19cf1b5359c
+    requires_disambiguation: false
+    direct_target_count: 1
+    routes:
+    - compound
+  angry:
+    sense_ids:
+    - ENS:f8c4bbfd0ea2d4ba3c6e66db
+    requires_disambiguation: false
+    direct_target_count: 1
+    routes:
+    - compound
   another occurrence of a pattern:
     sense_ids:
     - ENS:97ead269b05b1aa1bee7f31b
@@ -12802,6 +12927,13 @@ lemma_index:
     direct_target_count: 1
     routes:
     - atom
+  consciously felt anger:
+    sense_ids:
+    - ENS:8fd50d6cf4dbe6a79212d7ff
+    requires_disambiguation: false
+    direct_target_count: 1
+    routes:
+    - compound
   consciously felt fear:
     sense_ids:
     - ENS:88ab975881c9c9d5fb78ea88
@@ -15339,6 +15471,13 @@ lemma_index:
     direct_target_count: 1
     routes:
     - atom
+  productive cause of consciously felt anger:
+    sense_ids:
+    - ENS:b9dbd115edae42cc1cd038b8
+    requires_disambiguation: false
+    direct_target_count: 1
+    routes:
+    - compound
   productive cause of consciously felt fear:
     sense_ids:
     - ENS:fcdaf30a404477743d2967eb

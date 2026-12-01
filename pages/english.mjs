@@ -1,4 +1,4 @@
-import {contextsForWords,adjectiveGapAt} from './word_coverage_context.mjs?v=fear-conditions-1';
+import {contextsForWords,adjectiveMeaningAt} from './word_coverage_context.mjs?v=anger-conditions-1';
 import {isAttributiveProperty} from './nominals.mjs?v=partial-word-flow-1';
 const STOPWORDS=new Set('a an the to of in on at for from with am is are was were be being been do does did i you he she it we they this that these those my your his her its our their please now just may might maybe could can would will shall should perhaps possibly probably'.split(' '));
 const DIRECT=new Set(['atom','compound']);
@@ -216,8 +216,9 @@ function termCoverage(normalized,data,ranked,allSenses,raw=normalized){
       });
     });
     const matches=matchingSenses.map(sense=>{const ranking=rankBySense.get(sense.sense_id);return{sense_id:sense.sense_id,lemma:sense.lemma,sense_key:sense.sense_key,route:sense.route,target_id:sense.target_id,semantic_class_target_id:sense.semantic_class_target_id,definition:sense.definition,generalization:sense.generalization||null,fidelity:sense.fidelity||'indexed',plain_mapping:Boolean(sense.plain_mapping),part_of_speech:sense.part_of_speech||null,noun_label_allowed:Boolean(sense.noun_label_allowed),score:ranking?.score??0,match_type:ranking?.match_type??'word_match'}}).sort((a,b)=>{const exactA=a.lemma===word?1:0,exactB=b.lemma===word?1:0;return b.score-a.score||exactB-exactA||a.lemma.localeCompare(b.lemma)||a.sense_id.localeCompare(b.sense_id)});
-    const adjectiveGap=quoted.has(tokenIndex)?null:adjectiveGapAt(words,tokenIndex,matches);
-    if(adjectiveGap){matches.splice(matches.indexOf(adjectiveGap),1);matches.unshift(adjectiveGap);}
+    const adjectiveMeaning=quoted.has(tokenIndex)?null:adjectiveMeaningAt(words,tokenIndex,matches);
+    const adjectiveGap=adjectiveMeaning?.route==='gap'?adjectiveMeaning:null;
+    if(adjectiveMeaning){matches.splice(matches.indexOf(adjectiveMeaning),1);matches.unshift(adjectiveMeaning);}
     const authoritative=matches.some(match=>!match.plain_mapping)?matches.filter(match=>!match.plain_mapping):matches;
     const direct=authoritative.filter(match=>DIRECT.has(match.route));
     const gaps=authoritative.filter(match=>match.route==='gap');

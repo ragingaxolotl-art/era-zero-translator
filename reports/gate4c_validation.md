@@ -4,10 +4,10 @@ Status: **PASS — GATE 4C CORE SENSE INDEX CANONICAL; GATE 4D MAY BEGIN**
 
 - Checks passed: **17**
 - Checks failed: **0**
-- Sense records: **616**
-- Normalized lemmas: **592**
+- Sense records: **620**
+- Normalized lemmas: **596**
 - Atom-label senses: **324**
-- Compound-label senses: **126**
+- Compound-label senses: **128**
 - Explicit gap senses: **11**
 - Semantic-IR routes: **40**
 - Translator authorized: **no**

@@ -9420,3 +9420,170 @@ reviews:
     decision: 'rejected: missing meaning'
   recommendation: approve explicit_felt_or_causal_convention
   confidence: high
+- compound_id: CMP:cb08e472d5553618f3c93a4b
+  display_title: consciously felt anger
+  current_choice_reason: reviews/anger_conditions_2026_12_01.md; scores are author
+    judgments, not measured accuracy or independent validation.
+  candidates:
+  - candidate_id: explicit_felt_or_causal_convention
+    direction: Reuse the exact felt foundation with bound participants and an audible
+      added distinction.
+    scores:
+      atomicity: 9
+      address_fit: 10
+      family_fit: 10
+      neighbor_separation: 9
+      cross_family_separation: 9
+      compound_usefulness: 10
+      everyday_language_coverage: 8
+      technical_coverage: 10
+    total: 75
+    decision: winner
+    graph:
+      semantic_head: h
+      nodes:
+      - node_id: h
+        kind: compound_ref
+        compound_id: CMP:6c9e3042a361ccae6ecf5980
+        definition_version: 1.0.0
+      edges: []
+      conventional_meaning:
+        profile: EZLEX-1
+        sense_key: felt_anger
+        sound_code: 94
+        added_definition: 'The bound experiencer consciously feels anger: a felt emotional
+          stance of protest or opposition toward a perceived offense, frustration
+          or obstruction. The appraisal can be mistaken, imagined, diffuse or unspecified;
+          no actual wrongdoing, harm or danger is asserted. This state does not by
+          itself establish blame, aggression, an action or intention, intensity, onset,
+          duration, a diagnosis or absence of other feelings. A specified target of
+          anger is a separate relationship. Irritation or frustration without felt
+          anger, figurative angry weather and descriptions of outward expression alone
+          are excluded.'
+        excludes:
+        - Actual wrongdoing or damage without consciously felt anger
+        - Irritation, frustration or expression alone without the feeling of anger
+        - A specified anger target, blame, aggression or intention inferred from the
+          feeling
+        - Figurative angry weather or object-directed anger complements
+  - candidate_id: wrongdoing_or_aggression_alias
+    direction: Actual wrongdoing and aggression do not entail felt anger; anger does
+      not entail either.
+    scores:
+      atomicity: 8
+      address_fit: 9
+      family_fit: 9
+      neighbor_separation: 2
+      cross_family_separation: 3
+      compound_usefulness: 4
+      everyday_language_coverage: 3
+      technical_coverage: 4
+    total: 42
+    decision: 'rejected: subjective state and external behavior differ'
+  - candidate_id: unmarked_root_or_runtime
+    direction: Neither generic representation nor runtime state supplies the felt
+      quality or productive causal relation.
+    scores:
+      atomicity: 2
+      address_fit: 3
+      family_fit: 3
+      neighbor_separation: 1
+      cross_family_separation: 2
+      compound_usefulness: 2
+      everyday_language_coverage: 2
+      technical_coverage: 2
+    total: 17
+    decision: 'rejected: missing meaning'
+  recommendation: approve explicit_felt_or_causal_convention
+  confidence: high
+- compound_id: CMP:51775eb8e0e1b2d768d7820d
+  display_title: productive cause of consciously felt anger
+  current_choice_reason: reviews/anger_conditions_2026_12_01.md; scores are author
+    judgments, not measured accuracy or independent validation.
+  candidates:
+  - candidate_id: explicit_felt_or_causal_convention
+    direction: Reuse the exact felt foundation with bound participants and an audible
+      added distinction.
+    scores:
+      atomicity: 9
+      address_fit: 10
+      family_fit: 10
+      neighbor_separation: 9
+      cross_family_separation: 9
+      compound_usefulness: 10
+      everyday_language_coverage: 8
+      technical_coverage: 10
+    total: 75
+    decision: winner
+    graph:
+      semantic_head: h
+      nodes:
+      - node_id: q-anger
+        kind: compound_ref
+        compound_id: CMP:cb08e472d5553618f3c93a4b
+        definition_version: 1.0.0
+      - node_id: s-cause
+        kind: slot
+        slot_name: cause
+        slot_type: entity
+      - node_id: h
+        kind: root
+        root_id: ORI:211
+      edges:
+      - type: qualifies
+        from: q-anger
+        to: h
+      - type: fills_role
+        from: s-cause
+        to: h
+        role: cause
+      conventional_meaning:
+        profile: EZLEX-1
+        sense_key: caused_felt_anger
+        sound_code: 95
+        added_definition: A cause productively brings about the bound experiencer's
+          consciously felt anger. The exact anger dependency supplies that same experiencer's
+          felt emotional stance without asserting actual wrongdoing, harm or danger.
+          ORI:211 supplies the operative dependence of this anger on the cause's contribution;
+          this explicit convention makes that contribution causally productive rather
+          than merely correlated or a necessary background. The cause need not be
+          the target of anger, a conscious agent, intentional or blameworthy. No direct
+          contact, mechanism, intensity, aggression or duration is asserted. The causal
+          contribution and felt result remain together inside the event's ordered
+          scopes.
+        excludes:
+        - A cause is present or precedes the feeling without producing it
+        - Actual wrongdoing inferred from subjective anger
+        - The cause automatically identified as the target of anger or a blameworthy
+          agent
+        - A commanded, possible or negated causal episode asserted as accomplished
+  - candidate_id: wrongdoing_or_aggression_alias
+    direction: Actual wrongdoing and aggression do not entail felt anger; anger does
+      not entail either.
+    scores:
+      atomicity: 8
+      address_fit: 9
+      family_fit: 9
+      neighbor_separation: 2
+      cross_family_separation: 3
+      compound_usefulness: 4
+      everyday_language_coverage: 3
+      technical_coverage: 4
+    total: 42
+    decision: 'rejected: subjective state and external behavior differ'
+  - candidate_id: unmarked_root_or_runtime
+    direction: Neither generic representation nor runtime state supplies the felt
+      quality or productive causal relation.
+    scores:
+      atomicity: 2
+      address_fit: 3
+      family_fit: 3
+      neighbor_separation: 1
+      cross_family_separation: 2
+      compound_usefulness: 2
+      everyday_language_coverage: 2
+      technical_coverage: 2
+    total: 17
+    decision: 'rejected: missing meaning'
+  recommendation: approve explicit_felt_or_causal_convention
+  confidence: high
