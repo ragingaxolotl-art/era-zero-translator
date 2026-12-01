@@ -54,7 +54,7 @@ Checks passed: 16; checks failed: 0; entries: 126
 
 ```text
 Gate 4C validation: PASS
-Checks passed: 17; checks failed: 0; senses: 614; lemmas: 590
+Checks passed: 17; checks failed: 0; senses: 616; lemmas: 592
 ```
 
 ## PASS — validate Gate 4D coverage and ambiguity report
