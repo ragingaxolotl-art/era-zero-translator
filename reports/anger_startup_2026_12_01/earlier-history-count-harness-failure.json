@@ -1,0 +1,76 @@
+{
+  "site": "http://127.0.0.1:8785/",
+  "timestamp": "2026-12-01T15:47:12.476Z",
+  "cases": [
+    {
+      "width": 320,
+      "state": 0,
+      "historyFallback": false,
+      "moduleFailure": true,
+      "sentenceRestored": true,
+      "status": "pass"
+    },
+    {
+      "width": 390,
+      "state": 1,
+      "historyFallback": false,
+      "moduleFailure": true,
+      "sentenceRestored": true,
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "state": 2,
+      "historyFallback": false,
+      "moduleFailure": true,
+      "sentenceRestored": true,
+      "status": "pass"
+    }
+  ],
+  "downloads": [
+    {
+      "width": 320,
+      "historyFallback": false,
+      "arrangement": "melody",
+      "state": 0,
+      "status": "pass"
+    },
+    {
+      "width": 320,
+      "historyFallback": false,
+      "arrangement": "chords",
+      "state": 0,
+      "status": "pass"
+    },
+    {
+      "width": 390,
+      "historyFallback": false,
+      "arrangement": "melody",
+      "state": 1,
+      "status": "pass"
+    },
+    {
+      "width": 390,
+      "historyFallback": false,
+      "arrangement": "chords",
+      "state": 1,
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "historyFallback": false,
+      "arrangement": "melody",
+      "state": 2,
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "historyFallback": false,
+      "arrangement": "chords",
+      "state": 2,
+      "status": "pass"
+    }
+  ],
+  "status": "fail",
+  "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n5 !== 3\n\n    at file:///Volumes/Cyber%20Pet%20Workspace/Codex%20Projects/DBA%20placement%202026-11-22/tools/check_startup_recovery_browser.mjs:33:11"
+}
