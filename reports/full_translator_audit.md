@@ -10,7 +10,7 @@ Status: **PASS**
 - Dictionary roots: **324**
 - Compounds: **128**
 - Indexed senses: **620**
-- Public document records: **1789**
+- Public document records: **1791**
 
 ## Phrase matrix
 
@@ -105,7 +105,7 @@ Status: **PASS**
 - **PASS** — all generated root fields available
 - **PASS** — complete compound records
 - **PASS** — complete indexed dictionary options
-- **PASS** — document manifest count is exact: 1789 records
+- **PASS** — document manifest count is exact: 1791 records
 - **PASS** — every document path exists
 - **PASS** — required authority documents are public
 - **PASS** — all evidence categories available

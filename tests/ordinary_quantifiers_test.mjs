@@ -90,7 +90,7 @@ for(const text of [
  'No worker saved the file yesterday.','Every file was stored today.',
  'Every robot made a box.','No worker copied a file.','Not every robot put the box at a gate.',
  'Every robot copied files.','Every worker lifted the box or a crate.',
- 'Nora copied every file.','Both workers waited.','Three workers waited.','Every worker glorped the file.'
+ 'Nora copied every file.','Both workers saved the file.','Three workers waited.','Every worker glorped the file.'
 ]){
  assert(!storyReading(text,a)?.events,text);
  assert.equal(await scoreSongText(text,a,()=>{throw Error('No invented fallback');}),null,text);
