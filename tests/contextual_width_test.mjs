@@ -65,8 +65,12 @@ assert.throws(()=>decodeContextualStandardMidi(midiFromNoteTimeline(timeline.not
 await assert.rejects(composeNamedSentence('The board is wide.',await load('MAT:010')),e=>e.code==='width_standard_required');
 for(const standard of [{kind:'contextual',dimension:'mass'},{dimension:'physical_width',threshold:'2',scale:'meter'},
   {kind:'contextual',dimension:'physical_width',threshold:'2'}])await assert.rejects(composeNamedSentence('The board is wide.',await load('MAT:010'),{interpretation:'width_standard',standard}));
-for(const text of ['The board is wider than the gate.','The board is very wide.','The board is two meters wide.','The board looks narrow.',
+for(const text of ['The board is very wide.','The board is two meters wide.','The board looks narrow.',
   'The narrow gate opened.','The board is wide for a gate.'])assert.equal(parseNamedSentence(text),null,text);
+// A width comparison now has its own two-participant interpretation. It cannot
+// borrow the single-participant contextual wide/narrow standard.
+assert.equal(parseNamedSentence('The board is wider than the gate.').requiredInterpretation,'width_comparison');
+await assert.rejects(composeNamedSentence('The board is wider than the gate.',await load('MAT:010'),options),/interpretation is not available/);
 for(const norm of Object.keys(CONTEXTUAL_NORMS)){
   const text=`The board is ${norm}.`;
   assert.equal(recognizedClausePredicate(text,authority),norm,text);

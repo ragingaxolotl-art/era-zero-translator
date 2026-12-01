@@ -1,5 +1,5 @@
 import {describeClaim,describeRuntime} from './meaning_readback.mjs?v=counted-stories-1';
-import {everydayMeaning} from './everyday.mjs?v=ordinary-comparatives-1';
+import {everydayMeaning} from './everyday.mjs?v=width-comparison-1';
 import {scoreDictionaryClause} from './dictionary_clause_music.mjs?v=width-comparison-1';
 import {compactChordMidi} from './compact_chords.mjs?v=width-comparison-1';
 import {sentenceReadiness} from './sentence_readiness.mjs?v=width-comparison-1';

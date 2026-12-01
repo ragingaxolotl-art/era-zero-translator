@@ -6,6 +6,7 @@ path='lexicon/english_sense_index.yaml'
 migration_path='migrations/width_comparison_2026_12_01.yaml'
 review='reviews/width_comparison_2026_12_01.md'
 index=V.load_yaml(path)
+everyday=JSON.parse(File.read(File.join(V::ROOT,'lexicon/everyday_choices.json')))
 before=V.fingerprint(index.fetch('senses'))
 preserved=index.fetch('senses').map { |s| s.fetch('sense_id') }
 forms={
@@ -23,6 +24,9 @@ forms.each do |word,(dimension,relation,property,direction,other)|
   old=index['senses'].find { |s| s['sense_id']==record['sense_id'] }
   abort "Existing comparative sense differs: #{word}" if old && old!=record
   index['senses']<<record unless old
+  label = word == 'wider' ? 'Greater physical width than the comparison participant' : 'Less physical width than the comparison participant'
+  abort 'Existing width comparison label differs' if everyday.key?(record['sense_id']) && everyday[record['sense_id']] != label
+  everyday[record['sense_id']] = label
   added<<record.fetch('sense_id')
 end
 index['senses'].sort_by! { |s| [s.fetch('lemma'),s.fetch('sense_key'),s.fetch('sense_id')] }
@@ -35,4 +39,5 @@ unless File.exist?(File.join(V::ROOT,migration_path))
     'compound_fingerprint'=>V.fingerprint(V.load_yaml('lexicon/compound_dictionary.yaml').fetch('entries'))}))
 end
 V.write(path,YAML.dump(index))
+V.write('lexicon/everyday_choices.json',JSON.pretty_generate(everyday)+"\n")
 puts "Indexed #{added.length} physical width comparative forms; comparison dimension code 4 extends the existing grammar."
