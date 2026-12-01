@@ -1,0 +1,9 @@
+# Original-intention replay after anger vocabulary — December 1, 2026
+
+The unchanged 58 intentions retain **32 matching whole meanings**: 23 directly and nine after clarification. One case appropriately asks for a referent, two need missing definitions, and **23 whole meanings remain unsupported**. The new anger vocabulary is useful outside this fixed diagnostic and does not increase its score.
+
+The browser replay ran at `a302efe9ce9a973259fd31638c3820f6492cc223`, preserving the intention SHA-256 `ebaf840012a2e307213d6d611fca3def18d4ad418d06a4d0ee9900c4ae3fcb2d`. [Observations](goal_followup_2026_12_01_anger/initial.json), [clarifications](goal_followup_2026_12_01_anger/clarified.json), [choices](goal_followup_2026_12_01_anger/answers.json), [adjudication](goal_followup_2026_12_01_anger/adjudication.json) and the [case ledger](goal_followup_2026_12_01_anger/case-ledger.md) retain the evidence. Thirty-two successful meanings produce 64 MIDI exports with matching recovered meanings and expanded notes in both arrangements. All observations complete without script errors or horizontal overflow at 390 pixels.
+
+The final candidate-precedence correction at `af8346aed8803d082355c5644e575664197cc031` changes no analyzer result for these 58 inputs; the [direct before/after comparison](anger_conditions_2026_12_01/candidate-replay-comparison.json) records zero differences. The full final-core regression and release gates are documented in the [anger release evidence](anger_conditions_2026_12_01.md).
+
+This authored engineering diagnostic is not representative English accuracy, independent linguistic review or recorded-audio evidence. Endpoint scope, contextual pairs, restrictive only, degree, spatial/ordinal attachment, embedded propositions, commitments, richer nouns and broader quantities remain open.

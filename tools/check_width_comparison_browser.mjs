@@ -19,7 +19,7 @@ const cases=[
  {text:'If the cup is wider than the plate [1], then the plate is narrower than the cup [2].',group:['width_comparison','width_comparison'],operator:'conditional',states:[1,2]},
  {text:'It is narrower than that plate. [2]',pronoun:true,dimension:'physical_width',relation:'less_than',state:2,scopes:[]}
 ];
-const report={timestamp:new Date().toISOString(),site,layouts:[],downloads:[],otherMeanings:[],unsupported:[],staleCleared:[],keyboard:[],queueCleared:[]};
+const report={timestamp:new Date().toISOString(),site,loadAttempts:[],browserWorkflow:'One ordinary reading session per viewport; repeated sentences share loaded resources and queues are removed through the editor.',layouts:[],downloads:[],otherMeanings:[],unsupported:[],staleCleared:[],keyboard:[],queueCleared:[]};
 const browser=await chromium.launch({headless:true,...(process.env.DBA_CHROME?{executablePath:process.env.DBA_CHROME}:{})});
 const add=page=>page.getByRole('button',{name:'Add to song',exact:true}).filter({visible:true});
 async function translate(page,text){await page.locator('#sourceInput').fill(text);await page.locator('#analyzeButton').click();await page.waitForFunction(()=>!document.getElementById('analyzeButton').disabled);}
@@ -29,11 +29,23 @@ async function layout(page,width){
 }
 try{
  for(const width of [320,390,768]){
-  for(const item of cases){
-   const context=await browser.newContext({viewport:{width,height:900},acceptDownloads:true}),page=await context.newPage(),errors=[];
-   page.on('pageerror',e=>errors.push(e.message));
-   try{
-    await page.goto(site,{waitUntil:'networkidle',timeout:60000});await translate(page,item.text);await layout(page,width);
+  const context=await browser.newContext({viewport:{width,height:900},acceptDownloads:true}),page=await context.newPage(),errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  try{
+   // Preserve failed cold loads in the report; a normal document refresh can
+   // reuse successfully fetched files after a transient server response.
+   for(let attempt=1;attempt<=3;attempt++){
+    const record={width,attempt,httpErrors:[]},observe=response=>{if(response.status()>=400)record.httpErrors.push({url:response.url(),status:response.status()});};
+    page.on('response',observe);report.loadAttempts.push(record);
+    try{
+     await page.goto(site,{waitUntil:'domcontentloaded',timeout:60000});
+     await page.waitForFunction(()=>{const b=document.getElementById('analyzeButton');return b&&!b.disabled;},{},{timeout:30000});
+     record.ready=true;break;
+    }catch(error){record.ready=false;record.error=error.message;if(attempt===3)throw error;}
+    finally{page.off('response',observe);}
+   }
+   for(const item of cases){
+    await translate(page,item.text);await layout(page,width);
     assert.equal(await add(page).isVisible(),!!item.direct);
     if(item.direct){}else if(item.group){
      for(const [i,value] of item.group.entries())await page.getByLabel(`Clause ${i+1} comparison meaning`,{exact:true}).selectOption(value);
@@ -61,11 +73,7 @@ try{
      await page.getByRole('button',{name:'Remove line 1',exact:true}).click();assert.equal(await page.getByRole('button',{name:'Remove line 1',exact:true}).count(),0);report.queueCleared.push({text:item.text,status:'pass'});
     }
     await page.locator('#sourceInput').fill('Changed sentence');assert.equal(await add(page).isVisible(),false);report.staleCleared.push({width,text:item.text,status:'pass'});
-   }finally{await context.close();}
-  }
-  const context=await browser.newContext({viewport:{width,height:900}}),page=await context.newPage();
-  try{
-   await page.goto(site,{waitUntil:'networkidle'});
+   }
    for(const text of ['The lamp is narrower than the lantern.','Nora is wider than Mira.']){
     await translate(page,text);await page.getByRole('button',{name:'Another meaning',exact:true}).click();
     assert.equal(await add(page).isVisible(),false);assert.equal(await page.locator('#sourceInput').inputValue(),text);report.otherMeanings.push({width,text,status:'pass'});

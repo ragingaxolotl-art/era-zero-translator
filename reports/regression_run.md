@@ -1,6 +1,6 @@
 # Era Zero Complete Regression Run
 
-Status: **FAIL**
+Status: **PASS — ALL CURRENT-STATE CHECKS SUCCEEDED**
 
 Run this complete regression from the project root with:
 
@@ -154,25 +154,17 @@ Conversation validation: PASS · 14 passed · 0 failed · 6 turns
 Lore conversation validation: PASS · 66 passed · 0 failed · 5 presets · 22 turns
 ```
 
-## FAIL — audit game and story English translation profile
+## PASS — audit game and story English translation profile
 
 ```text
-Game/story translation audit: FAIL
-Checks passed: 85; failed: 1; phrases: 69
+Game/story translation audit: PASS
+Checks passed: 86; failed: 0; phrases: 69
 ```
 
-```text
-FAIL: phrase: I am angry. — anger_affect; i:participant_reference, am:function_word, angry:canonical
-```
-
-## FAIL — audit ordinary-language, game, and lore phrase coverage
+## PASS — audit ordinary-language, game, and lore phrase coverage
 
 ```text
-Ordinary-language corpus: FAIL · 144 phrases · 1 failures
-```
-
-```text
-game_story: I am angry. — angry must be documented_gap; got canonical
+Ordinary-language corpus: PASS · 144 phrases · 0 failures
 ```
 
 ## PASS — validate complete plain-English discovery and matching layer
