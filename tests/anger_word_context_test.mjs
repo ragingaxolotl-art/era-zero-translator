@@ -18,4 +18,11 @@ const synthetic={...a,senses:[...a.senses,{sense_id:'TEST:adj',lemma:'glimmered'
 for(const text of ['Nora is glimmered.','The glimmered child waited.']){
  const term=analyzeEnglish(text,synthetic).term_coverage.find(t=>t.term==='glimmered');assert.equal(term.status,'canonical');assert.equal(term.matches[0].sense_id,'TEST:adj');count++;
 }
-console.log(`PASS ${count} contextual descriptor and causal-verb choices; unimplemented neighboring meanings remain gaps.`);
+for(const text of ['I am angry.','Is the child angry?']){
+ const result=analyzeEnglish(text,a);
+ assert.equal(result.candidates[0].target_id,'CMP:cb08e472d5553618f3c93a4b');
+ assert(result.candidates.some(candidate=>candidate.sense_id==='GSE:024'&&candidate.route==='gap'));
+ assert.equal(result.decision.auto_resolution_allowed,false,'A ranked word meaning does not bind a whole sentence.');
+}
+
+console.log(`PASS ${count} contextual word choices and two sentence candidate checks; broader gaps remain available and unimplemented neighboring meanings stay unresolved.`);

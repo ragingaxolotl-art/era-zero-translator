@@ -1,6 +1,6 @@
 # Era Zero Complete Regression Run
 
-Status: **PASS — ALL CURRENT-STATE CHECKS SUCCEEDED**
+Status: **FAIL**
 
 Run this complete regression from the project root with:
 
@@ -47,14 +47,14 @@ Valid cases: 12; invalid cases: 23; dictionary entries: 0
 
 ```text
 Gate 4B validation: PASS
-Checks passed: 16; checks failed: 0; entries: 126
+Checks passed: 16; checks failed: 0; entries: 128
 ```
 
 ## PASS — validate Gate 4C English concept and sense index
 
 ```text
 Gate 4C validation: PASS
-Checks passed: 17; checks failed: 0; senses: 616; lemmas: 592
+Checks passed: 17; checks failed: 0; senses: 620; lemmas: 596
 ```
 
 ## PASS — validate Gate 4D coverage and ambiguity report
@@ -154,23 +154,31 @@ Conversation validation: PASS · 14 passed · 0 failed · 6 turns
 Lore conversation validation: PASS · 66 passed · 0 failed · 5 presets · 22 turns
 ```
 
-## PASS — audit game and story English translation profile
+## FAIL — audit game and story English translation profile
 
 ```text
-Game/story translation audit: PASS
-Checks passed: 86; failed: 0; phrases: 69
+Game/story translation audit: FAIL
+Checks passed: 85; failed: 1; phrases: 69
 ```
 
-## PASS — audit ordinary-language, game, and lore phrase coverage
+```text
+FAIL: phrase: I am angry. — anger_affect; i:participant_reference, am:function_word, angry:canonical
+```
+
+## FAIL — audit ordinary-language, game, and lore phrase coverage
 
 ```text
-Ordinary-language corpus: PASS · 144 phrases · 0 failures
+Ordinary-language corpus: FAIL · 144 phrases · 1 failures
+```
+
+```text
+game_story: I am angry. — angry must be documented_gap; got canonical
 ```
 
 ## PASS — validate complete plain-English discovery and matching layer
 
 ```text
-Plain-English matching: PASS (450/450 labels; 450 complete mappings)
+Plain-English matching: PASS (452/452 labels; 452 complete mappings)
 ```
 
 ## PASS — validate lexical/POS audit and DBA concept-intake workflow

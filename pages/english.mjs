@@ -243,6 +243,14 @@ export function analyzeEnglish(raw,data,{limit=Number.POSITIVE_INFINITY}={}){
   const allSenses=[...data.senses,...(data.game_story_senses||[]),...(data.local_senses||[]),...plainMappedSenses(data)].filter(contextsForWords(normalized,data.senses)),candidateSenses=allSenses.filter(sense=>sense.route!=='label');
   const ranked=candidateSenses.map(sense=>scoreSense(sense,normalized,inputTokens)).filter(Boolean).sort((a,b)=>Number(b.reviewed_label_match)-Number(a.reviewed_label_match)||b.score-a.score||b.specificity-a.specificity||a.sense_id.localeCompare(b.sense_id)).slice(0,limit);
   const coverage=termCoverage(normalized,data,ranked,allSenses,text);
+  // A defined adjective in this occurrence should lead its older broad gap.
+  // Keep that gap as an alternative, and retain the normal ambiguity checks.
+  if(ranked[0]?.route==='gap'){
+    const gap=ranked[0],term=coverage.find(item=>item.semantic_kind==='descriptor'&&
+      item.matches.some(match=>match.sense_id===gap.sense_id)&&DIRECT.has(item.matches[0]?.route));
+    const index=term?ranked.findIndex(candidate=>candidate.sense_id===term.matches[0].sense_id):-1;
+    if(index>0)ranked.unshift(ranked.splice(index,1)[0]);
+  }
   const unresolvedSemantic=coverage.some(item=>item.status==='unresolved_semantic');
   if(!ranked.length)return{status:'ok',input:raw,normalized_input:normalized,speech_act_proposal:intent.speechAct,explicit_runtime_state:intent.runtime,runtime_inference:intent.runtimeSource,candidates:[],candidate_count:0,term_coverage:coverage,decision:{auto_resolution_allowed:false,requires_clarification:true,reasons:[unresolvedSemantic?'unresolved_semantic_content':'phonemic_labels_only'],competing_sense_ids:[]}};
   ranked.forEach(candidate=>{candidate.required_roles=candidate.target_id?data.required_roles[candidate.target_id]||[]:[]});
