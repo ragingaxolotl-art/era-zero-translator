@@ -2,7 +2,7 @@ import {passiveClause} from './story_passives.mjs?v=explicit-agent-passives-1';
 import {storyTime,timeScopeChoice} from './story_time.mjs?v=ordinary-requirements-1';
 import {ordinaryQuantifiedSubject,quantifiedNegationChoice} from './story_quantifiers.mjs?v=ordinary-quantifiers-1';
 import {requirementVerb,requirementMeaning} from './story_requirements.mjs?v=ordinary-requirements-1';
-import {continuingStateVerb,continuingStateMeaning} from './continuing_states.mjs';
+import {continuingStateVerb,continuingStateMeaning} from './continuing_states.mjs?v=continuing-states-1';
 import {validStorySlots} from './story_saved_adjectives.mjs?v=ordinary-comparatives-1';
 import {isPassageHead} from './passage_nouns.mjs';
 import {knownValueReading} from './known_value.mjs?v=ordinary-requirements-1';
