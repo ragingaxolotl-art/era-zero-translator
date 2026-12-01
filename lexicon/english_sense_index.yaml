@@ -3,8 +3,8 @@ metadata:
   title: Era Zero Gate 4C English Concept and Sense Index
   version: 1.0.0
   status: canonical_core_release
-  sense_count: 614
-  lemma_count: 590
+  sense_count: 616
+  lemma_count: 592
   canonical_atom_senses: 324
   canonical_compound_senses: 126
   reviewed_high_frequency_senses: 84
@@ -6792,6 +6792,31 @@ senses:
   confidence: high
   controlled_input_allowed: false
   provenance: reviews/contextual_width_2026_11_22.md
+- lemma: narrower
+  part_of_speech: adjective
+  sense_key: physical_physical_width_less_than_comparative
+  route: semantic_ir
+  definition: The bound bearer's physical width is strictly less than that of the
+    bound comparison participant in the selected context. Both ordered participants
+    are required, with contextually relevant width axes and cross-sections. No numeric
+    measurement, difference magnitude, contextual narrow threshold or persistence
+    is asserted. Negation scopes this strict comparison and allows equality; it is
+    not the opposite strict comparison. Runtime 0/1/2 remains independent of comparison,
+    time and negation.
+  sense_id: ENS:05093ea2c65cd512d5efd7ef
+  display_form: narrower
+  surface_forms:
+  - narrower
+  selection_cues:
+  - The cup is narrower than the plate.
+  - Selected physical width comparison between two participants
+  excluded_readings:
+  - length, area, volume, figurative scope, opportunity or permission
+  - Absolute state, numerical difference, degree modifier, superlative, or missing
+    comparison participant
+  confidence: high
+  controlled_input_allowed: false
+  provenance: reviews/width_comparison_2026_12_01.md
 - sense_id: ENS:54cebdf8df4e1f09cef4dd05
   lemma: nonactualized artifact generation
   display_form: nonactualized artifact generation
@@ -11682,6 +11707,31 @@ senses:
   confidence: high
   controlled_input_allowed: false
   provenance: reviews/contextual_width_2026_11_22.md
+- lemma: wider
+  part_of_speech: adjective
+  sense_key: physical_physical_width_greater_than_comparative
+  route: semantic_ir
+  definition: The bound bearer's physical width is strictly greater than that of the
+    bound comparison participant in the selected context. Both ordered participants
+    are required, with contextually relevant width axes and cross-sections. No numeric
+    measurement, difference magnitude, contextual wide threshold or persistence is
+    asserted. Negation scopes this strict comparison and allows equality; it is not
+    the opposite strict comparison. Runtime 0/1/2 remains independent of comparison,
+    time and negation.
+  sense_id: ENS:d8eccc145a44fb8d19515b8b
+  display_form: wider
+  surface_forms:
+  - wider
+  selection_cues:
+  - The cup is wider than the plate.
+  - Selected physical width comparison between two participants
+  excluded_readings:
+  - length, area, volume, figurative scope, opportunity or permission
+  - Absolute state, numerical difference, degree modifier, superlative, or missing
+    comparison participant
+  confidence: high
+  controlled_input_allowed: false
+  provenance: reviews/width_comparison_2026_12_01.md
 - lemma: wrong
   part_of_speech: adjective
   sense_key: incorrect_judgment_by_a_participant
@@ -14141,6 +14191,13 @@ lemma_index:
     direct_target_count: 0
     routes:
     - semantic_ir
+  narrower:
+    sense_ids:
+    - ENS:05093ea2c65cd512d5efd7ef
+    requires_disambiguation: true
+    direct_target_count: 0
+    routes:
+    - semantic_ir
   nonactualized artifact generation:
     sense_ids:
     - ENS:54cebdf8df4e1f09cef4dd05
@@ -15857,6 +15914,13 @@ lemma_index:
   wide:
     sense_ids:
     - ENS:adfd937c4f5cf2f2a7d912ab
+    requires_disambiguation: true
+    direct_target_count: 0
+    routes:
+    - semantic_ir
+  wider:
+    sense_ids:
+    - ENS:d8eccc145a44fb8d19515b8b
     requires_disambiguation: true
     direct_target_count: 0
     routes:

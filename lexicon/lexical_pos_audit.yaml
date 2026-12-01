@@ -5,11 +5,11 @@ metadata:
   status: noncanonical_metadata_complete
   canonical_semantic_changes: 0
   root_count: 324
-  indexed_sense_count: 614
+  indexed_sense_count: 616
   game_story_surface_sense_count: 48
-  total_audited_senses: 662
+  total_audited_senses: 664
   part_of_speech_counts:
-    adjective: 53
+    adjective: 55
     adverb: 2
     conjunction: 3
     grammar: 1
@@ -18450,6 +18450,24 @@ senses:
   fidelity: high
   controlled_input_allowed: false
   authority_layer: english_sense_index
+- sense_id: ENS:05093ea2c65cd512d5efd7ef
+  lemma: narrower
+  part_of_speech: adjective
+  surface_forms:
+  - narrower
+  route: semantic_ir
+  target_id:
+  sense_key: physical_physical_width_less_than_comparative
+  definition: The bound bearer's physical width is strictly less than that of the
+    bound comparison participant in the selected context. Both ordered participants
+    are required, with contextually relevant width axes and cross-sections. No numeric
+    measurement, difference magnitude, contextual narrow threshold or persistence
+    is asserted. Negation scopes this strict comparison and allows equality; it is
+    not the opposite strict comparison. Runtime 0/1/2 remains independent of comparison,
+    time and negation.
+  fidelity: high
+  controlled_input_allowed: false
+  authority_layer: english_sense_index
 - sense_id: ENS:54cebdf8df4e1f09cef4dd05
   lemma: nonactualized artifact generation
   part_of_speech: verb_phrase
@@ -22095,6 +22113,24 @@ senses:
     No numerical cutoff, measured value, universal threshold or equality with another
     occurrence's standard is asserted. The opposite adjective may use a different
     standard; grammatical negation and runtime 0/1/2 remain separate.
+  fidelity: high
+  controlled_input_allowed: false
+  authority_layer: english_sense_index
+- sense_id: ENS:d8eccc145a44fb8d19515b8b
+  lemma: wider
+  part_of_speech: adjective
+  surface_forms:
+  - wider
+  route: semantic_ir
+  target_id:
+  sense_key: physical_physical_width_greater_than_comparative
+  definition: The bound bearer's physical width is strictly greater than that of the
+    bound comparison participant in the selected context. Both ordered participants
+    are required, with contextually relevant width axes and cross-sections. No numeric
+    measurement, difference magnitude, contextual wide threshold or persistence is
+    asserted. Negation scopes this strict comparison and allows equality; it is not
+    the opposite strict comparison. Runtime 0/1/2 remains independent of comparison,
+    time and negation.
   fidelity: high
   controlled_input_allowed: false
   authority_layer: english_sense_index

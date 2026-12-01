@@ -9,8 +9,8 @@ Status: **PASS**
 - Phrase cases: **80**
 - Dictionary roots: **324**
 - Compounds: **126**
-- Indexed senses: **614**
-- Public document records: **1487**
+- Indexed senses: **616**
+- Public document records: **1490**
 
 ## Phrase matrix
 
@@ -105,7 +105,7 @@ Status: **PASS**
 - **PASS** — all generated root fields available
 - **PASS** — complete compound records
 - **PASS** — complete indexed dictionary options
-- **PASS** — document manifest count is exact: 1487 records
+- **PASS** — document manifest count is exact: 1490 records
 - **PASS** — every document path exists
 - **PASS** — required authority documents are public
 - **PASS** — all evidence categories available

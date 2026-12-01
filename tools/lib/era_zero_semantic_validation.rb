@@ -15,7 +15,7 @@ module EraZeroSemanticValidation
   module_function
   def valid_property_comparison?(node, ir)
     return EraZeroContextualStandards.valid?(node, ir) if node["standard"] == "contextual"
-    return false unless %w[mass thermodynamic_temperature luminance].include?(node["dimension"]) && %w[equal greater_than less_than at_least at_most not_equal].include?(node["relation"]) && (node.keys - %w[node_id kind operator dimension relation]).empty?
+    return false unless %w[mass thermodynamic_temperature luminance physical_width].include?(node["dimension"]) && %w[equal greater_than less_than at_least at_most not_equal].include?(node["relation"]) && (node.keys - %w[node_id kind operator dimension relation]).empty?
     scopes = ir.fetch("edges").select { |e| e["type"] == "scopes" && e["to"] == node["node_id"] }
     return false unless scopes.length == 1
     predicate = ir.fetch("nodes").find { |n| n["node_id"] == scopes[0]["from"] }

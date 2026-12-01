@@ -40,6 +40,7 @@ Status: **CURRENT**
 | many | 1 | grammar | — |
 | move | 3 | atom, gap, semantic_ir | MOV:121 |
 | narrow | 1 | semantic_ir | — |
+| narrower | 1 | semantic_ir | — |
 | not | 1 | grammar | — |
 | one | 1 | grammar | — |
 | or | 1 | grammar | — |
@@ -61,3 +62,4 @@ Status: **CURRENT**
 | wait | 2 | compound, semantic_ir | CMP:e17374fbc08546afa196b2cd |
 | water | 1 | gap | — |
 | wide | 1 | semantic_ir | — |
+| wider | 1 | semantic_ir | — |
