@@ -36,6 +36,8 @@ December 1 [requirement/adjective extension](../reports/required_feelings_2026_1
 
 [Dictionary loading and retry](../reports/browser_loading_2026_11_23.md) now prevent early translation against missing data and retain the sentence through retry. The [unchanged 58-intention replay](../reports/goal_followup_2026_11_23.md) verifies 28 whole meanings, correctly leaves three cases unresolved, and identifies 27 unsupported meanings. The first two priorities remain open.
 
+December 1 [continuing-state wording](../reports/continuing_states_2026_12_01.md): a selected temporal sense of copular still reuses the existing stay/remain compound, including feeling, stored and physical conditions. All 295 clean regression checks, eight release gates, 327 Lore tests and both local browser integrations pass. Both public sites are published and verified, with all 20 local/public MIDI hashes matching. Negative continuation, continuing a negative state or possibility, degree, action continuation and explicit duration remain open; no new vocabulary or musical frame is added.
+
 ### 3. Expand reusable meanings and their English forms together
 
 November 30 guidance correction: [simple quantity, degree and continuation gaps](../reports/sentence_gap_guidance_2026_11_30.md) now explain the missing grammar without asking for false root definitions. Approved noun meanings remain available, and genuinely unknown verbs/adjectives still need definitions. This improves the failure flow; it does not implement the unsupported sentence constructions or close either of the first two priorities.
