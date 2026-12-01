@@ -1,0 +1,11 @@
+# Required feeling conditions — author review
+
+This change addresses a composition gap: the five reviewed adjectives happy, sad, hungry, thirsty and tired already have participant-bound definitions and music, but ordinary need/requirement sentences could not use them. Reuse those exact definitions and their dependency chains. No root, compound, dictionary alias or musical frame is added.
+
+A requirement scopes over the complete felt condition, including its experiencer. It does not assert that the person already has that experience. Duty and practical/logical necessity retain the existing explicit choice. Requiring a negative condition differs from negating a requirement; questions, time, quantification and runtime 0/1/2 remain separate. “Must not be sad” is not a synonym for “must be happy.” Hunger and thirst do not diagnose a bodily deficit; fatigue is not sleep or dormancy.
+
+The shared story composer renders the existing bound compound with the story's participant number in its nested experiencer slot. Its outer sentence role must name that same participant. The inverse validates the complete conventional dependency chain and rejects conflicting performed bindings, including when both numbers individually identify valid participants. Both melody and compact chords use the same definition and recover the same meaning without English or hidden source metadata.
+
+Earlier standalone adjective sentences keep their existing composer. Earlier feeling descriptions on subject and object nouns retain their exact music. Frozen fixtures cover 60 standalone and 30 attributed performances from the pre-change sources. The extension covers existing need-to, must and have-to constructions across new participants, supported dates, questions, quantifiers, neutral references and requirement scopes. It does not create entries for individual sentences.
+
+Degree, object-directed feelings, feel/feeling paraphrases, perfect requirements and currently unsupported linked requirement constructions remain unresolved. The parser must not drop those words to obtain a score. This review and the focused tests are authored engineering evidence, not independent linguistic adjudication or a general translator-completion claim.

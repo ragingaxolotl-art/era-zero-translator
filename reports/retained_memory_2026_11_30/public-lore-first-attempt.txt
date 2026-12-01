@@ -1,0 +1,15 @@
+{"site":"https://ragingaxolotl-art.github.io/cyber-pet-lore/translator/","status":"fail","layouts":0,"downloads":0,"choices":0,"unsupported":0,"keyboard":0,"staleCleared":0,"queueCleared":0,"error":"locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#catalogJump option').nth(50)\u001b[22m\n\n    at /Volumes/Cyber Pet Workspace/Codex Projects/DBA placement 2026-11-22/tools/check_retained_memory_browser.mjs:43:116"}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#catalogJump option').nth(50)[22m
+
+    at /Volumes/Cyber Pet Workspace/Codex Projects/DBA placement 2026-11-22/tools/check_retained_memory_browser.mjs:43:116 {
+  log: [ "  - waiting for locator('#catalogJump option').nth(50)" ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.3
