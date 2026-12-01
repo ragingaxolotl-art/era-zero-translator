@@ -12,7 +12,7 @@ Status: **PASS — CANONICAL PACKET VERIFIED**
 
 ## PASS — machine-readable syntax
 
-all 253 project YAML files parse
+all 254 project YAML files parse
 
 ## PASS — packet scope
 

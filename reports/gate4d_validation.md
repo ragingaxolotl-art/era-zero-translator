@@ -4,9 +4,9 @@ Status: **PASS — GATE 4D COMPLETE; GATE 4E MAY BEGIN**
 
 - Checks passed: **11**
 - Checks failed: **0**
-- Measured senses: **608**
-- Measured lemmas: **584**
-- Direct lexical coverage: **90.63%**
+- Measured senses: **614**
+- Measured lemmas: **590**
+- Direct lexical coverage: **90.72%**
 - Explicit gaps: **11**
 - Translator authorized: **no**
 
