@@ -1,0 +1,70 @@
+[
+  {
+    "text": "Both workers waited.",
+    "result": null
+  },
+  {
+    "text": "Both the workers waited.",
+    "result": null
+  },
+  {
+    "text": "Not both workers waited.",
+    "result": null
+  },
+  {
+    "text": "Did both workers wait?",
+    "result": null
+  },
+  {
+    "text": "Both children are angry.",
+    "result": null
+  },
+  {
+    "text": "Both saved the file.",
+    "result": {
+      "entities": [
+        {
+          "reference": "Both",
+          "label": "Both",
+          "plural": false,
+          "category": "person",
+          "owner": null
+        },
+        {
+          "reference": "the file",
+          "label": "the file",
+          "head": "file",
+          "plural": false,
+          "category": "thing",
+          "owner": null
+        }
+      ],
+      "events": [
+        {
+          "predicate": "CMP:58cfa479709294b9809be1b7",
+          "arguments": [
+            {
+              "role": "actor",
+              "entity": 0,
+              "properties": []
+            },
+            {
+              "role": "target",
+              "entity": 1,
+              "properties": []
+            }
+          ],
+          "scopes": [
+            "time_before_speech"
+          ],
+          "quantifier": null,
+          "negated_quantifier": false
+        }
+      ],
+      "relations": [],
+      "runtime": 1,
+      "act": "assertion",
+      "notes": []
+    }
+  }
+]

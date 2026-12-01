@@ -10,6 +10,8 @@ The field audit tests 51 inputs through the song controls, measures the sound of
 
 December 1: **Nora is angry** and **The closed hatch angered Nora** now share a reusable felt-state definition, with the cause and experiencer kept distinct. If translator files fail to load, **Retry loading** retains your typed sentence. The [combined evidence and remaining limits](../reports/anger_startup_2026_12_01.md) distinguish supported examples from unfinished English and recorded-audio coverage.
 
+December 1: **Both workers waited** and **Both children are angry** now describe the particular pair meant in context. **Not both workers waited** preserves a different negative meaning. If “both … did not” could mean either reading, the translator asks which you intend. See [pair examples and boundaries](../reports/contextual_pairs_2026_12_01.md).
+
 ## Try a sentence
 
 - Enter “I swim.” Choose whether you mean a recurring practice, an unfolding action, or one narrated episode. The choice affects the performed meaning.

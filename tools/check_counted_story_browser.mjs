@@ -70,7 +70,7 @@ try{
    for(const [text,choices] of [[cases[1].text,['Another quantity relationship']],[cases.at(-1).text,['Another meaning']]]){
     await translate(page,text);for(const label of choices)await page.getByRole('button',{name:label,exact:true}).click();assert.equal(await add(page).count(),0);report.choices.push({width,text,choices,status:'pass'});
    }
-   for(const text of ['Both workers waited.','Exactly three tired workers waited.','Exactly three workers frightened Nora.','Exactly three workers were afraid.','Exactly three workers waited and Nora arrived.']){
+   for(const text of ['Both workers saved the file.','Exactly three tired workers waited.','Exactly three workers frightened Nora.','Exactly three workers were afraid.','Exactly three workers waited and Nora arrived.']){
     await translate(page,text);assert.equal(await add(page).count(),0);report.unsupported.push({width,text,status:'pass'});
    }
    await translate(page,cases[1].text);await page.getByRole('button',{name:exact,exact:true}).focus();await page.keyboard.press('Enter');await add(page).waitFor();
