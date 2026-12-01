@@ -1,6 +1,6 @@
 # Era Zero Translator Readiness Roadmap
 
-**Current status — December 1:** the full translator remains unfinished. The [active plan](../docs/full-translator-next-steps.md), [fear release evidence](fear_conditions_2026_12_01.md) and [unchanged-intention diagnostic](goal_followup_2026_12_01_fear.md) supersede the historical core-release summary below. The active priorities are reusable verbs/adjectives and whole-sentence usability. Current inventory is 324 roots, 126 compounds and 614 indexed senses. The diagnostic verifies 30 intended meanings, three appropriately unresolved cases and 25 unsupported meanings in 58 authored cases; it is not representative English accuracy. General recorded-audio recovery remains deferred.
+**Current status — December 1:** the full translator remains unfinished. The [active plan](../docs/full-translator-next-steps.md), [temporal release evidence](reduced_temporal_2026_12_01.md) and [unchanged-intention diagnostic](goal_followup_2026_12_01_temporal.md) supersede the historical core-release summary below. The active priorities are reusable verbs/adjectives and whole-sentence usability. Current inventory is 324 roots, 126 compounds and 614 indexed senses. The diagnostic verifies 31 intended meanings, three appropriately unresolved cases and 24 unsupported meanings in 58 authored cases; it is not representative English accuracy. General recorded-audio recovery remains deferred.
 
 ## Historical core-release answer
 
