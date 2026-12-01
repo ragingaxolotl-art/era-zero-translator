@@ -9,21 +9,21 @@ This report measures the approved Gate 4C index, not unrestricted English. Its b
 
 ## Coverage
 
-- Indexed senses: **608** across **584** normalized lemmas.
+- Indexed senses: **614** across **590** normalized lemmas.
 - Direct atom mappings: **360**.
-- Direct compound mappings: **191**.
+- Direct compound mappings: **197**.
 - Grammar-dependent senses: **8**.
 - Semantic-IR-dependent senses: **38**.
 - Explicit unsupported gaps: **11**.
-- Direct lexical coverage of the full index: **90.63%**.
-- Structurally routed coverage, including future grammar/IR: **98.19%**.
-- Exact controlled-label coverage: **100% of 324 atoms and 100% of 124 compounds**.
+- Direct lexical coverage of the full index: **90.72%**.
+- Structurally routed coverage, including future grammar/IR: **98.21%**.
+- Exact controlled-label coverage: **100% of 324 atoms and 100% of 126 compounds**.
 
 The reviewed high-frequency layer has **48.81%** direct lexical coverage and **86.9%** eventual coverage after the planned grammar and semantic IR exist. Its remaining **13.1%** are honest vocabulary gaps.
 
 ## Ambiguity
 
-- Lemmas requiring disambiguation or nonlexical routing: **57/584 (9.76%)**.
+- Lemmas requiring disambiguation or nonlexical routing: **57/590 (9.66%)**.
 - Lemmas with more than one direct canonical target: **7**.
 - Critical polysemy includes *send*, *receive*, *share*, *change*, *exist*, and similar domain-sensitive verbs.
 

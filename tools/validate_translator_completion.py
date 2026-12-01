@@ -20,6 +20,7 @@ if not args.node:
 
 commands = [['ruby', path] for path in [
     'tests/retained_memory_pins_test.rb',
+    'tests/fear_conditions_pins_test.rb',
     'tests/ordinary_comparative_pins_test.rb', 'tests/placement_dictionary_test.rb', 'tests/information_storage_pins_test.rb',
     'tests/container_actions_pins_test.rb', 'tests/physical_closing_pins_test.rb',
     'tests/contextual_width_pins_test.rb', 'tests/physical_holding_surface_pins_test.rb', 'tests/information_vocabulary_pins_test.rb', 'tests/physical_vocabulary_pins_test.rb',

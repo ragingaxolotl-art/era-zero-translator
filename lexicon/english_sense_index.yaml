@@ -3,15 +3,15 @@ metadata:
   title: Era Zero Gate 4C English Concept and Sense Index
   version: 1.0.0
   status: canonical_core_release
-  sense_count: 608
-  lemma_count: 584
+  sense_count: 614
+  lemma_count: 590
   canonical_atom_senses: 324
-  canonical_compound_senses: 124
+  canonical_compound_senses: 126
   reviewed_high_frequency_senses: 84
   scope: Exact canonical labels plus a reviewed high-frequency polysemy and routing
     layer; not an exhaustive English dictionary.
   atomic_lexicon_fingerprint: a6b9e2a49fe2123bc80fec8f44b7287e3e0ff79f5ef316e34dc86c1466a4eb28
-  compound_dictionary_fingerprint: f04b4aa64601aaad7712ae31321a0dfb8ae6cb7264bbb2d0c4dc6ea3476440dd
+  compound_dictionary_fingerprint: '091d1b4e4b48893cf96c04999f36565e74bdcc025efbae0f5238f09719768dc0'
   semantic_ir_started: false
   translator_started: false
 senses:
@@ -959,6 +959,33 @@ senses:
   confidence: high
   controlled_input_allowed: true
   provenance: lexicon/compound_dictionary.yaml
+- lemma: afraid
+  part_of_speech: adjective
+  sense_key: felt_fear
+  route: compound
+  target_id: CMP:c3f2bafbd6b9f7374885936e
+  definition: 'The bound experiencer consciously feels fear: an emotional felt orientation
+    toward a perceived threat. The perceived threat can be mistaken, imagined or unspecified;
+    no actual danger or damage is asserted. This state does not by itself establish
+    a true belief, a wish to escape, avoidance behavior, intensity, onset, cause,
+    diagnosis or absence of other feelings. A specified feared object is a separate
+    relationship. Polite hedging, an impersonal risk estimate and caution without
+    felt fear are excluded.'
+  sense_id: ENS:c2f76703f9926f1f9854c0ff
+  display_form: afraid
+  surface_forms:
+  - afraid
+  selection_cues:
+  - Nora is afraid.
+  excluded_readings: &1
+  - Objective danger or damage without felt fear
+  - Mere representation, caution or risk calculation without the feeling
+  - A specified feared object, actual hazard, intention or avoidance inferred from
+    the feeling
+  - Polite afraid-that hedging or fear-to/that complements
+  confidence: high
+  controlled_input_allowed: false
+  provenance: reviews/fear_conditions_2026_12_01.md
 - sense_id: ENS:b3a61677f9ceaa9d33f9798c
   lemma: after
   display_form: after
@@ -2893,6 +2920,31 @@ senses:
   confidence: authoritative
   controlled_input_allowed: true
   provenance: lexicon/atoms.yaml
+- lemma: consciously felt fear
+  part_of_speech: noun_phrase
+  sense_key: canonical_compound_label
+  route: compound
+  target_id: CMP:c3f2bafbd6b9f7374885936e
+  definition: 'The bound experiencer consciously feels fear: an emotional felt orientation
+    toward a perceived threat. The perceived threat can be mistaken, imagined or unspecified;
+    no actual danger or damage is asserted. This state does not by itself establish
+    a true belief, a wish to escape, avoidance behavior, intensity, onset, cause,
+    diagnosis or absence of other feelings. A specified feared object is a separate
+    relationship. Polite hedging, an impersonal risk estimate and caution without
+    felt fear are excluded.'
+  sense_id: ENS:88ab975881c9c9d5fb78ea88
+  display_form: consciously felt fear
+  selection_cues:
+  - exact approved compound label
+  - all component restrictions are intended
+  excluded_readings:
+  - Objective danger or damage without felt fear; Mere representation, caution or
+    risk calculation without the feeling; A specified feared object, actual hazard,
+    intention or avoidance inferred from the feeling; Polite afraid-that hedging or
+    fear-to/that complements
+  confidence: high
+  controlled_input_allowed: true
+  provenance: lexicon/compound_dictionary.yaml
 - sense_id: ENS:2fb286a241fc6e074c808382
   lemma: consciously felt self-condition
   display_form: consciously felt self-condition
@@ -4492,6 +4544,28 @@ senses:
   confidence: high
   controlled_input_allowed: false
   provenance: lexicon/story_compound_batch.json
+- lemma: fearful
+  part_of_speech: adjective
+  sense_key: felt_fear
+  route: compound
+  target_id: CMP:c3f2bafbd6b9f7374885936e
+  definition: 'The bound experiencer consciously feels fear: an emotional felt orientation
+    toward a perceived threat. The perceived threat can be mistaken, imagined or unspecified;
+    no actual danger or damage is asserted. This state does not by itself establish
+    a true belief, a wish to escape, avoidance behavior, intensity, onset, cause,
+    diagnosis or absence of other feelings. A specified feared object is a separate
+    relationship. Polite hedging, an impersonal risk estimate and caution without
+    felt fear are excluded.'
+  sense_id: ENS:c57c3c8a36728e8363bfbb48
+  display_form: fearful
+  surface_forms:
+  - fearful
+  selection_cues:
+  - Nora is afraid.
+  excluded_readings: *1
+  confidence: high
+  controlled_input_allowed: false
+  provenance: reviews/fear_conditions_2026_12_01.md
 - sense_id: ENS:8824e67d1b7579fa4e61a836
   lemma: felt bodily replenishment need
   display_form: felt bodily replenishment need
@@ -4763,6 +4837,37 @@ senses:
   confidence: high
   controlled_input_allowed: false
   provenance: Gate 4C reviewed routing
+- lemma: frighten
+  part_of_speech: verb
+  sense_key: caused_felt_fear
+  route: compound
+  target_id: CMP:3b516d312d103e8fdf372983
+  definition: A cause productively brings about the bound experiencer's consciously
+    felt fear. The exact fear dependency supplies that same experiencer's felt orientation
+    toward perceived threat, without asserting real danger. ORI:211 supplies the operative
+    dependence of this fear on the cause's contribution; this explicit convention
+    makes that contribution causally productive rather than merely correlated or a
+    necessary background. The cause need not be the feared object, a conscious agent,
+    intentional or dangerous. No direct contact, mechanism, intensity, avoidance behavior
+    or duration is asserted. The causal contribution and felt result remain together
+    inside the event's ordered scopes.
+  sense_id: ENS:2a2751122b6a1dc6e8c7ddbf
+  display_form: frighten
+  surface_forms:
+  - frighten
+  - frightens
+  - frightened
+  - frightening
+  selection_cues:
+  - The closed hatch frightened Nora.
+  excluded_readings: &2
+  - A cause is present or precedes the feeling without producing it
+  - An actual dangerous stimulus inferred from a subjective fear
+  - The causal stimulus automatically identified as the feared object
+  - A commanded, possible or negated causal episode asserted as accomplished
+  confidence: high
+  controlled_input_allowed: false
+  provenance: reviews/fear_conditions_2026_12_01.md
 - lemma: full
   part_of_speech: adjective
   sense_key: relevant_physical_contents_at_capacity
@@ -9801,6 +9906,33 @@ senses:
   confidence: authoritative
   controlled_input_allowed: true
   provenance: lexicon/atoms.yaml
+- lemma: productive cause of consciously felt fear
+  part_of_speech: noun_phrase
+  sense_key: canonical_compound_label
+  route: compound
+  target_id: CMP:3b516d312d103e8fdf372983
+  definition: A cause productively brings about the bound experiencer's consciously
+    felt fear. The exact fear dependency supplies that same experiencer's felt orientation
+    toward perceived threat, without asserting real danger. ORI:211 supplies the operative
+    dependence of this fear on the cause's contribution; this explicit convention
+    makes that contribution causally productive rather than merely correlated or a
+    necessary background. The cause need not be the feared object, a conscious agent,
+    intentional or dangerous. No direct contact, mechanism, intensity, avoidance behavior
+    or duration is asserted. The causal contribution and felt result remain together
+    inside the event's ordered scopes.
+  sense_id: ENS:fcdaf30a404477743d2967eb
+  display_form: productive cause of consciously felt fear
+  selection_cues:
+  - exact approved compound label
+  - all component restrictions are intended
+  excluded_readings:
+  - A cause is present or precedes the feeling without producing it; An actual dangerous
+    stimulus inferred from a subjective fear; The causal stimulus automatically identified
+    as the feared object; A commanded, possible or negated causal episode asserted
+    as accomplished
+  confidence: high
+  controlled_input_allowed: true
+  provenance: lexicon/compound_dictionary.yaml
 - sense_id: ENS:4e3e07163b8d7c7749a15c97
   lemma: program
   display_form: program
@@ -10699,6 +10831,33 @@ senses:
   confidence: high
   controlled_input_allowed: false
   provenance: lexicon/information_storage_batch_2026_11_23.json
+- lemma: scare
+  part_of_speech: verb
+  sense_key: caused_felt_fear
+  route: compound
+  target_id: CMP:3b516d312d103e8fdf372983
+  definition: A cause productively brings about the bound experiencer's consciously
+    felt fear. The exact fear dependency supplies that same experiencer's felt orientation
+    toward perceived threat, without asserting real danger. ORI:211 supplies the operative
+    dependence of this fear on the cause's contribution; this explicit convention
+    makes that contribution causally productive rather than merely correlated or a
+    necessary background. The cause need not be the feared object, a conscious agent,
+    intentional or dangerous. No direct contact, mechanism, intensity, avoidance behavior
+    or duration is asserted. The causal contribution and felt result remain together
+    inside the event's ordered scopes.
+  sense_id: ENS:0d9dd2e110220986badd625a
+  display_form: scare
+  surface_forms:
+  - scare
+  - scares
+  - scared
+  - scaring
+  selection_cues:
+  - The closed hatch frightened Nora.
+  excluded_readings: *2
+  confidence: high
+  controlled_input_allowed: false
+  provenance: reviews/fear_conditions_2026_12_01.md
 - lemma: see
   part_of_speech: verb
   sense_key: visual_perception_of_a_target
@@ -11908,6 +12067,13 @@ lemma_index:
     direct_target_count: 1
     routes:
     - compound
+  afraid:
+    sense_ids:
+    - ENS:c2f76703f9926f1f9854c0ff
+    requires_disambiguation: false
+    direct_target_count: 1
+    routes:
+    - compound
   after:
     sense_ids:
     - ENS:b3a61677f9ceaa9d33f9798c
@@ -12586,6 +12752,13 @@ lemma_index:
     direct_target_count: 1
     routes:
     - atom
+  consciously felt fear:
+    sense_ids:
+    - ENS:88ab975881c9c9d5fb78ea88
+    requires_disambiguation: false
+    direct_target_count: 1
+    routes:
+    - compound
   consciously felt self-condition:
     sense_ids:
     - ENS:2fb286a241fc6e074c808382
@@ -13169,6 +13342,13 @@ lemma_index:
     direct_target_count: 1
     routes:
     - compound
+  fearful:
+    sense_ids:
+    - ENS:c57c3c8a36728e8363bfbb48
+    requires_disambiguation: false
+    direct_target_count: 1
+    routes:
+    - compound
   felt bodily replenishment need:
     sense_ids:
     - ENS:8824e67d1b7579fa4e61a836
@@ -13262,6 +13442,13 @@ lemma_index:
     direct_target_count: 0
     routes:
     - gap
+  frighten:
+    sense_ids:
+    - ENS:2a2751122b6a1dc6e8c7ddbf
+    requires_disambiguation: false
+    direct_target_count: 1
+    routes:
+    - compound
   full:
     sense_ids:
     - ENS:a679c6a0b9c38fcbf5732b3c
@@ -15095,6 +15282,13 @@ lemma_index:
     direct_target_count: 1
     routes:
     - atom
+  productive cause of consciously felt fear:
+    sense_ids:
+    - ENS:fcdaf30a404477743d2967eb
+    requires_disambiguation: false
+    direct_target_count: 1
+    routes:
+    - compound
   program:
     sense_ids:
     - ENS:4e3e07163b8d7c7749a15c97
@@ -15358,6 +15552,13 @@ lemma_index:
   save:
     sense_ids:
     - ENS:aa66bdfba590e41a8853dc3f
+    requires_disambiguation: false
+    direct_target_count: 1
+    routes:
+    - compound
+  scare:
+    sense_ids:
+    - ENS:0d9dd2e110220986badd625a
     requires_disambiguation: false
     direct_target_count: 1
     routes:

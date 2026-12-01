@@ -6,7 +6,7 @@ metadata:
   approval_basis: User delegated approval by requesting the next translator-readiness
     stage
   architecture: spec/compound_architecture_1.0.yaml
-  entry_count: 124
+  entry_count: 126
   scope: A deliberately bounded first release of broadly useful, high-confidence compounds;
     not an English concept index.
   atomic_meanings_changed: false
@@ -1722,6 +1722,105 @@ entries:
   serialization:
     canonical_format: EZC-JSON-1
     content_digest: 36f60b14c3c3f26ad71f2564196f32ac4c625a06ff10471037edb39412a1fc57
+- architecture_version: '1.0'
+  semantic_head: h
+  nodes:
+  - node_id: q-fear
+    kind: compound_ref
+    compound_id: CMP:c3f2bafbd6b9f7374885936e
+    definition_version: 1.0.0
+  - node_id: s-cause
+    kind: slot
+    slot_name: cause
+    slot_type: entity
+  - node_id: h
+    kind: root
+    root_id: ORI:211
+  edges:
+  - type: qualifies
+    from: q-fear
+    to: h
+  - type: fills_role
+    from: s-cause
+    to: h
+    role: cause
+  lexical_constraints:
+  - Every nested felt-self condition is anchored to the explicitly bound experiencer;
+    never substitute the speaker.
+  - The lexical convention supplies the added feeling or productive-cause distinction;
+    root adjacency alone does not entail it.
+  - Time, scope, grammatical negation, speech act, experiential quality and runtime
+    0/1/2 remain independent.
+  conventional_meaning:
+    profile: EZLEX-1
+    sense_key: caused_felt_fear
+    sound_code: 93
+    added_definition: A cause productively brings about the bound experiencer's consciously
+      felt fear. The exact fear dependency supplies that same experiencer's felt orientation
+      toward perceived threat, without asserting real danger. ORI:211 supplies the
+      operative dependence of this fear on the cause's contribution; this explicit
+      convention makes that contribution causally productive rather than merely correlated
+      or a necessary background. The cause need not be the feared object, a conscious
+      agent, intentional or dangerous. No direct contact, mechanism, intensity, avoidance
+      behavior or duration is asserted. The causal contribution and felt result remain
+      together inside the event's ordered scopes.
+    excludes:
+    - A cause is present or precedes the feeling without producing it
+    - An actual dangerous stimulus inferred from a subjective fear
+    - The causal stimulus automatically identified as the feared object
+    - A commanded, possible or negated causal episode asserted as accomplished
+  compound_id: CMP:3b516d312d103e8fdf372983
+  content_digest: 3b516d312d103e8fdf372983e54f45313030b9f515e5872c7e5f90b5fe35d2b8
+  definition_version: 1.0.0
+  status: approved
+  approval_date: '2026-12-01'
+  display_title: productive cause of consciously felt fear
+  english_glosses:
+  - productive cause of consciously felt fear
+  invariant_definition: A cause productively brings about the bound experiencer's
+    consciously felt fear. The exact fear dependency supplies that same experiencer's
+    felt orientation toward perceived threat, without asserting real danger. ORI:211
+    supplies the operative dependence of this fear on the cause's contribution; this
+    explicit convention makes that contribution causally productive rather than merely
+    correlated or a necessary background. The cause need not be the feared object,
+    a conscious agent, intentional or dangerous. No direct contact, mechanism, intensity,
+    avoidance behavior or duration is asserted. The causal contribution and felt result
+    remain together inside the event's ordered scopes.
+  boundaries:
+    includes: A cause productively brings about the bound experiencer's consciously
+      felt fear. The exact fear dependency supplies that same experiencer's felt orientation
+      toward perceived threat, without asserting real danger. ORI:211 supplies the
+      operative dependence of this fear on the cause's contribution; this explicit
+      convention makes that contribution causally productive rather than merely correlated
+      or a necessary background. The cause need not be the feared object, a conscious
+      agent, intentional or dangerous. No direct contact, mechanism, intensity, avoidance
+      behavior or duration is asserted. The causal contribution and felt result remain
+      together inside the event's ordered scopes.
+    excludes: A cause is present or precedes the feeling without producing it; An
+      actual dangerous stimulus inferred from a subjective fear; The causal stimulus
+      automatically identified as the feared object; A commanded, possible or negated
+      causal episode asserted as accomplished
+  collision_audit: reviews/fear_conditions_2026_12_01.md; convention 93 adds the stated
+    distinction with exact prior dependencies and explicit participant bindings.
+  confidence: high
+  approval_record: migrations/fear_conditions_2026_12_01.yaml
+  approval_basis: Author semantic review under the user-directed translator completion
+    goal; reviews/fear_conditions_2026_12_01.md. Not independent linguistic validation
+    or separate user approval of each definition.
+  examples:
+    ordinary: The closed hatch frightened Nora.
+    technical: Every nested felt-self condition is anchored to the explicitly bound
+      experiencer; never substitute the speaker. The lexical convention supplies the
+      added feeling or productive-cause distinction; root adjacency alone does not
+      entail it. Time, scope, grammatical negation, speech act, experiential quality
+      and runtime 0/1/2 remain independent.
+    future_compound: Reuse the exact causal episode before adding a mechanism, degree,
+      duration or intended outcome.
+    counterexample: Nora was already afraid for an unrelated reason when the hatch
+      appeared.
+  serialization:
+    canonical_format: EZC-JSON-1
+    content_digest: 3b516d312d103e8fdf372983e54f45313030b9f515e5872c7e5f90b5fe35d2b8
 - architecture_version: '1.0'
   semantic_head: h
   nodes:
@@ -6771,6 +6870,85 @@ entries:
   serialization:
     canonical_format: EZC-JSON-1
     content_digest: c332d2e89b9f6177486fc93bd0d39e619aef528b2289e83bcce41d7e7c1e3474
+- architecture_version: '1.0'
+  semantic_head: h
+  nodes:
+  - node_id: h
+    kind: compound_ref
+    compound_id: CMP:6c9e3042a361ccae6ecf5980
+    definition_version: 1.0.0
+  edges: []
+  lexical_constraints:
+  - Every nested felt-self condition is anchored to the explicitly bound experiencer;
+    never substitute the speaker.
+  - The lexical convention supplies the added feeling or productive-cause distinction;
+    root adjacency alone does not entail it.
+  - Time, scope, grammatical negation, speech act, experiential quality and runtime
+    0/1/2 remain independent.
+  conventional_meaning:
+    profile: EZLEX-1
+    sense_key: felt_fear
+    sound_code: 92
+    added_definition: 'The bound experiencer consciously feels fear: an emotional
+      felt orientation toward a perceived threat. The perceived threat can be mistaken,
+      imagined or unspecified; no actual danger or damage is asserted. This state
+      does not by itself establish a true belief, a wish to escape, avoidance behavior,
+      intensity, onset, cause, diagnosis or absence of other feelings. A specified
+      feared object is a separate relationship. Polite hedging, an impersonal risk
+      estimate and caution without felt fear are excluded.'
+    excludes:
+    - Objective danger or damage without felt fear
+    - Mere representation, caution or risk calculation without the feeling
+    - A specified feared object, actual hazard, intention or avoidance inferred from
+      the feeling
+    - Polite afraid-that hedging or fear-to/that complements
+  compound_id: CMP:c3f2bafbd6b9f7374885936e
+  content_digest: c3f2bafbd6b9f7374885936eef4e482640c60e7f10aa2d42a6491f6a7a8ca171
+  definition_version: 1.0.0
+  status: approved
+  approval_date: '2026-12-01'
+  display_title: consciously felt fear
+  english_glosses:
+  - consciously felt fear
+  invariant_definition: 'The bound experiencer consciously feels fear: an emotional
+    felt orientation toward a perceived threat. The perceived threat can be mistaken,
+    imagined or unspecified; no actual danger or damage is asserted. This state does
+    not by itself establish a true belief, a wish to escape, avoidance behavior, intensity,
+    onset, cause, diagnosis or absence of other feelings. A specified feared object
+    is a separate relationship. Polite hedging, an impersonal risk estimate and caution
+    without felt fear are excluded.'
+  boundaries:
+    includes: 'The bound experiencer consciously feels fear: an emotional felt orientation
+      toward a perceived threat. The perceived threat can be mistaken, imagined or
+      unspecified; no actual danger or damage is asserted. This state does not by
+      itself establish a true belief, a wish to escape, avoidance behavior, intensity,
+      onset, cause, diagnosis or absence of other feelings. A specified feared object
+      is a separate relationship. Polite hedging, an impersonal risk estimate and
+      caution without felt fear are excluded.'
+    excludes: Objective danger or damage without felt fear; Mere representation, caution
+      or risk calculation without the feeling; A specified feared object, actual hazard,
+      intention or avoidance inferred from the feeling; Polite afraid-that hedging
+      or fear-to/that complements
+  collision_audit: reviews/fear_conditions_2026_12_01.md; convention 92 adds the stated
+    distinction with exact prior dependencies and explicit participant bindings.
+  confidence: high
+  approval_record: migrations/fear_conditions_2026_12_01.yaml
+  approval_basis: Author semantic review under the user-directed translator completion
+    goal; reviews/fear_conditions_2026_12_01.md. Not independent linguistic validation
+    or separate user approval of each definition.
+  examples:
+    ordinary: Nora is afraid.
+    technical: Every nested felt-self condition is anchored to the explicitly bound
+      experiencer; never substitute the speaker. The lexical convention supplies the
+      added feeling or productive-cause distinction; root adjacency alone does not
+      entail it. Time, scope, grammatical negation, speech act, experiential quality
+      and runtime 0/1/2 remain independent.
+    future_compound: Reuse this same bound feeling before adding a cause, feared object,
+      intensity or relief.
+    counterexample: A sensor estimates a risk without any conscious feeling.
+  serialization:
+    canonical_format: EZC-JSON-1
+    content_digest: c3f2bafbd6b9f7374885936eef4e482640c60e7f10aa2d42a6491f6a7a8ca171
 - architecture_version: '1.0'
   semantic_head: h
   nodes:

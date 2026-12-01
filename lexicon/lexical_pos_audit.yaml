@@ -5,21 +5,21 @@ metadata:
   status: noncanonical_metadata_complete
   canonical_semantic_changes: 0
   root_count: 324
-  indexed_sense_count: 608
+  indexed_sense_count: 614
   game_story_surface_sense_count: 48
-  total_audited_senses: 656
+  total_audited_senses: 662
   part_of_speech_counts:
-    adjective: 51
+    adjective: 53
     adverb: 2
     conjunction: 3
     grammar: 1
     interjection: 1
     noun: 32
-    noun_phrase: 340
+    noun_phrase: 342
     number: 1
     preposition: 2
     quantifier: 1
-    verb: 114
+    verb: 116
     verb_phrase: 108
   policy: English senses carry parts of speech; Era Zero roots retain address-derived
     semantic affordances and may support more than one English syntactic realization.
@@ -14101,13 +14101,31 @@ senses:
   fidelity: high
   controlled_input_allowed: true
   authority_layer: english_sense_index
+- sense_id: ENS:c2f76703f9926f1f9854c0ff
+  lemma: afraid
+  part_of_speech: adjective
+  surface_forms:
+  - afraid
+  route: compound
+  target_id: CMP:c3f2bafbd6b9f7374885936e
+  sense_key: felt_fear
+  definition: 'The bound experiencer consciously feels fear: an emotional felt orientation
+    toward a perceived threat. The perceived threat can be mistaken, imagined or unspecified;
+    no actual danger or damage is asserted. This state does not by itself establish
+    a true belief, a wish to escape, avoidance behavior, intensity, onset, cause,
+    diagnosis or absence of other feelings. A specified feared object is a separate
+    relationship. Polite hedging, an impersonal risk estimate and caution without
+    felt fear are excluded.'
+  fidelity: high
+  controlled_input_allowed: false
+  authority_layer: english_sense_index
 - sense_id: ENS:b3a61677f9ceaa9d33f9798c
   lemma: after
   part_of_speech: preposition
   surface_forms:
   - after
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: temporal_order
   definition: Order one occurrence later than another.
   fidelity: high
@@ -14119,7 +14137,7 @@ senses:
   surface_forms:
   - and
   route: grammar
-  target_id: 
+  target_id:
   sense_key: coordination_all
   definition: Coordinate all listed expressions conjunctively.
   fidelity: high
@@ -14372,7 +14390,7 @@ senses:
   surface_forms:
   - be
   route: grammar
-  target_id: 
+  target_id:
   sense_key: copular_predication
   definition: Link a referent to a predicate or identity assertion.
   fidelity: high
@@ -14384,7 +14402,7 @@ senses:
   surface_forms:
   - become
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: generic_transition
   definition: Enter a context-selected state.
   fidelity: high
@@ -14396,7 +14414,7 @@ senses:
   surface_forms:
   - before
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: temporal_order
   definition: Order one occurrence earlier than another.
   fidelity: high
@@ -14447,7 +14465,7 @@ senses:
   surface_forms:
   - bright
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: contextual_luminance_bright
   definition: The material bearer's photometric surface luminance in the contextual
     viewing direction is above the local contextual bright standard. The selected
@@ -14478,7 +14496,7 @@ senses:
   surface_forms:
   - build
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: generate_composite_artifact
   definition: Generate an artifact while establishing its composite arrangement.
   fidelity: high
@@ -14504,7 +14522,7 @@ senses:
   surface_forms:
   - cause
   route: grammar
-  target_id: 
+  target_id:
   sense_key: semantic_role
   definition: Mark or introduce the cause role of an occurrence.
   fidelity: high
@@ -14692,7 +14710,7 @@ senses:
   surface_forms:
   - change
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: generic_state_transition
   definition: Transition between context-selected states without enough domain information
     to choose an atom.
@@ -14828,7 +14846,7 @@ senses:
   surface_forms:
   - cold
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: contextual_thermodynamic_temperature_cold
   definition: The material bearer's thermodynamic temperature is below the local contextual
     cold standard. The selected physical reading requires a bound bearer and an explicit
@@ -15547,6 +15565,24 @@ senses:
   fidelity: authoritative
   controlled_input_allowed: true
   authority_layer: english_sense_index
+- sense_id: ENS:88ab975881c9c9d5fb78ea88
+  lemma: consciously felt fear
+  part_of_speech: noun_phrase
+  surface_forms:
+  - consciously felt fear
+  route: compound
+  target_id: CMP:c3f2bafbd6b9f7374885936e
+  sense_key: canonical_compound_label
+  definition: 'The bound experiencer consciously feels fear: an emotional felt orientation
+    toward a perceived threat. The perceived threat can be mistaken, imagined or unspecified;
+    no actual danger or damage is asserted. This state does not by itself establish
+    a true belief, a wish to escape, avoidance behavior, intensity, onset, cause,
+    diagnosis or absence of other feelings. A specified feared object is a separate
+    relationship. Polite hedging, an impersonal risk estimate and caution without
+    felt fear are excluded.'
+  fidelity: high
+  controlled_input_allowed: true
+  authority_layer: english_sense_index
 - sense_id: ENS:2fb286a241fc6e074c808382
   lemma: consciously felt self-condition
   part_of_speech: noun_phrase
@@ -15602,7 +15638,7 @@ senses:
   surface_forms:
   - continue
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: persistence_of_occurrence
   definition: Maintain an occurrence across a later interval.
   fidelity: high
@@ -15707,7 +15743,7 @@ senses:
   surface_forms:
   - cross
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: boundary_traversal
   definition: Move from one side of a boundary locus to another.
   fidelity: high
@@ -15833,7 +15869,7 @@ senses:
   surface_forms:
   - dim
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: contextual_luminance_dim
   definition: The material bearer's photometric surface luminance in the contextual
     viewing direction is below the local contextual dim standard. The selected physical
@@ -16735,6 +16771,24 @@ senses:
   fidelity: high
   controlled_input_allowed: false
   authority_layer: english_sense_index
+- sense_id: ENS:c57c3c8a36728e8363bfbb48
+  lemma: fearful
+  part_of_speech: adjective
+  surface_forms:
+  - fearful
+  route: compound
+  target_id: CMP:c3f2bafbd6b9f7374885936e
+  sense_key: felt_fear
+  definition: 'The bound experiencer consciously feels fear: an emotional felt orientation
+    toward a perceived threat. The perceived threat can be mistaken, imagined or unspecified;
+    no actual danger or damage is asserted. This state does not by itself establish
+    a true belief, a wish to escape, avoidance behavior, intensity, onset, cause,
+    diagnosis or absence of other feelings. A specified feared object is a separate
+    relationship. Polite hedging, an impersonal risk estimate and caution without
+    felt fear are excluded.'
+  fidelity: high
+  controlled_input_allowed: false
+  authority_layer: english_sense_index
 - sense_id: ENS:8824e67d1b7579fa4e61a836
   lemma: felt bodily replenishment need
   part_of_speech: noun_phrase
@@ -16890,7 +16944,7 @@ senses:
   surface_forms:
   - follow
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: trajectory_tracking
   definition: Move while maintaining a relation to another mover or route.
   fidelity: high
@@ -16902,7 +16956,7 @@ senses:
   surface_forms:
   - food
   route: gap
-  target_id: 
+  target_id:
   sense_key: nutritive_material
   definition: Material conventionally suitable for consumption to support life.
   fidelity: high
@@ -16914,7 +16968,7 @@ senses:
   surface_forms:
   - forget
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: lose_access_to_representation
   definition: Cease manifest access to or preservation of a representation.
   fidelity: high
@@ -16939,9 +16993,32 @@ senses:
   surface_forms:
   - friend
   route: gap
-  target_id: 
+  target_id:
   sense_key: social_friendship
   definition: A person standing in a socially recognized friendship relation.
+  fidelity: high
+  controlled_input_allowed: false
+  authority_layer: english_sense_index
+- sense_id: ENS:2a2751122b6a1dc6e8c7ddbf
+  lemma: frighten
+  part_of_speech: verb
+  surface_forms:
+  - frighten
+  - frightens
+  - frightened
+  - frightening
+  route: compound
+  target_id: CMP:3b516d312d103e8fdf372983
+  sense_key: caused_felt_fear
+  definition: A cause productively brings about the bound experiencer's consciously
+    felt fear. The exact fear dependency supplies that same experiencer's felt orientation
+    toward perceived threat, without asserting real danger. ORI:211 supplies the operative
+    dependence of this fear on the cause's contribution; this explicit convention
+    makes that contribution causally productive rather than merely correlated or a
+    necessary background. The cause need not be the feared object, a conscious agent,
+    intentional or dangerous. No direct contact, mechanism, intensity, avoidance behavior
+    or duration is asserted. The causal contribution and felt result remain together
+    inside the event's ordered scopes.
   fidelity: high
   controlled_input_allowed: false
   authority_layer: english_sense_index
@@ -16983,7 +17060,7 @@ senses:
   surface_forms:
   - future
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: reference_time_after_now
   definition: Locate an occurrence after the reference present.
   fidelity: high
@@ -17031,7 +17108,7 @@ senses:
   surface_forms:
   - go
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: abstract_transition
   definition: Enter another nonspatial state through a context-specific transition.
   fidelity: high
@@ -17087,7 +17164,7 @@ senses:
   surface_forms:
   - have
   route: grammar
-  target_id: 
+  target_id:
   sense_key: perfect_auxiliary
   definition: Mark perfect aspect in English input.
   fidelity: high
@@ -17099,7 +17176,7 @@ senses:
   surface_forms:
   - have
   route: gap
-  target_id: 
+  target_id:
   sense_key: possession
   definition: Stand in a possession or control relation.
   fidelity: high
@@ -17162,7 +17239,7 @@ senses:
   surface_forms:
   - heavy
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: contextual_mass_heavy
   definition: The material bearer's physical mass is above the local contextual heavy
     standard. The selected physical reading requires a bound bearer and an explicit
@@ -17199,7 +17276,7 @@ senses:
   surface_forms:
   - home
   route: gap
-  target_id: 
+  target_id:
   sense_key: affective_social_center
   definition: A socially or affectively anchored place of belonging.
   fidelity: high
@@ -17211,7 +17288,7 @@ senses:
   surface_forms:
   - home
   route: gap
-  target_id: 
+  target_id:
   sense_key: physical_dwelling
   definition: A structure conventionally serving as a habitual dwelling.
   fidelity: high
@@ -17223,7 +17300,7 @@ senses:
   surface_forms:
   - hot
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: contextual_thermodynamic_temperature_hot
   definition: The material bearer's thermodynamic temperature is above the local contextual
     hot standard. The selected physical reading requires a bound bearer and an explicit
@@ -17268,7 +17345,7 @@ senses:
   surface_forms:
   - if
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: conditional
   definition: Make one proposition conditional on another.
   fidelity: high
@@ -17366,7 +17443,7 @@ senses:
   surface_forms:
   - know
   route: gap
-  target_id: 
+  target_id:
   sense_key: truth_entailing_knowledge
   definition: Possess justified or truth-entailing knowledge.
   fidelity: high
@@ -17848,7 +17925,7 @@ senses:
   surface_forms:
   - light
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: contextual_mass_light
   definition: The material bearer's physical mass is below the local contextual light
     standard. The selected physical reading requires a bound bearer and an explicit
@@ -18212,7 +18289,7 @@ senses:
   surface_forms:
   - many
   route: grammar
-  target_id: 
+  target_id:
   sense_key: plural_quantity
   definition: Specify contextually large cardinality.
   fidelity: high
@@ -18326,7 +18403,7 @@ senses:
   surface_forms:
   - move
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: cause_target_displacement
   definition: Cause a distinct target to undergo movement.
   fidelity: high
@@ -18338,7 +18415,7 @@ senses:
   surface_forms:
   - move
   route: gap
-  target_id: 
+  target_id:
   sense_key: emotional_effect
   definition: Cause an affective response.
   fidelity: high
@@ -18362,7 +18439,7 @@ senses:
   surface_forms:
   - narrow
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: contextual_physical_width_narrow
   definition: The material bearer's lateral physical extent along a contextually selected
     transverse axis and section is below the local contextual narrow standard. The
@@ -18660,7 +18737,7 @@ senses:
   surface_forms:
   - not
   route: grammar
-  target_id: 
+  target_id:
   sense_key: negation
   definition: Negate a scoped proposition, predicate, or participant relation.
   fidelity: high
@@ -18742,7 +18819,7 @@ senses:
   surface_forms:
   - one
   route: grammar
-  target_id: 
+  target_id:
   sense_key: quantity_one
   definition: Specify cardinal quantity one.
   fidelity: high
@@ -19403,7 +19480,7 @@ senses:
   surface_forms:
   - or
   route: grammar
-  target_id: 
+  target_id:
   sense_key: coordination_any
   definition: Coordinate alternatives disjunctively.
   fidelity: high
@@ -19497,7 +19574,7 @@ senses:
   surface_forms:
   - past
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: reference_time_before_now
   definition: Locate an occurrence before the reference present.
   fidelity: high
@@ -19509,7 +19586,7 @@ senses:
   surface_forms:
   - pause
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: temporary_suspension
   definition: Suspend an occurrence while preserving the possibility of continuation.
   fidelity: high
@@ -20671,6 +20748,26 @@ senses:
   fidelity: authoritative
   controlled_input_allowed: true
   authority_layer: english_sense_index
+- sense_id: ENS:fcdaf30a404477743d2967eb
+  lemma: productive cause of consciously felt fear
+  part_of_speech: noun_phrase
+  surface_forms:
+  - productive cause of consciously felt fear
+  route: compound
+  target_id: CMP:3b516d312d103e8fdf372983
+  sense_key: canonical_compound_label
+  definition: A cause productively brings about the bound experiencer's consciously
+    felt fear. The exact fear dependency supplies that same experiencer's felt orientation
+    toward perceived threat, without asserting real danger. ORI:211 supplies the operative
+    dependence of this fear on the cause's contribution; this explicit convention
+    makes that contribution causally productive rather than merely correlated or a
+    necessary background. The cause need not be the feared object, a conscious agent,
+    intentional or dangerous. No direct contact, mechanism, intensity, avoidance behavior
+    or duration is asserted. The causal contribution and felt result remain together
+    inside the event's ordered scopes.
+  fidelity: high
+  controlled_input_allowed: true
+  authority_layer: english_sense_index
 - sense_id: ENS:4e3e07163b8d7c7749a15c97
   lemma: program
   part_of_speech: noun
@@ -20930,7 +21027,7 @@ senses:
   surface_forms:
   - remember
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: manifest_latent_representation
   definition: Bring a previously latent representation into manifest cognition.
   fidelity: high
@@ -21163,7 +21260,7 @@ senses:
   surface_forms:
   - return
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: function_result
   definition: Produce a value as the result of a computational occurrence.
   fidelity: high
@@ -21175,7 +21272,7 @@ senses:
   surface_forms:
   - return
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: movement_to_prior_position
   definition: Move to a position previously occupied or treated as origin.
   fidelity: high
@@ -21204,7 +21301,7 @@ senses:
   surface_forms:
   - rough
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: contextual_surface_texture_rough
   definition: The material bearer's physical surface irregularity in the contextually
     selected surface region and at the selected scale is above the local contextual
@@ -21259,7 +21356,7 @@ senses:
   surface_forms:
   - run
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: locomotion
   definition: Move by a gait convention not atomically distinguished in Motion.
   fidelity: high
@@ -21271,7 +21368,7 @@ senses:
   surface_forms:
   - run
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: machine_operation
   definition: Maintain a machine in active operation.
   fidelity: high
@@ -21283,7 +21380,7 @@ senses:
   surface_forms:
   - run
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: program_execution
   definition: Instantiate an occurrence that executes a program definition.
   fidelity: high
@@ -21311,7 +21408,7 @@ senses:
   surface_forms:
   - safe
   route: gap
-  target_id: 
+  target_id:
   sense_key: acceptable_risk
   definition: Below a contextually acceptable risk threshold.
   fidelity: high
@@ -21358,6 +21455,29 @@ senses:
     or consciousness. No named store, physical medium, permanent or power-loss-safe
     retention, subsequent access, new version, additional transfer or rescue meaning
     is supplied. Ongoing aspect does not assert that the saving operation has completed.
+  fidelity: high
+  controlled_input_allowed: false
+  authority_layer: english_sense_index
+- sense_id: ENS:0d9dd2e110220986badd625a
+  lemma: scare
+  part_of_speech: verb
+  surface_forms:
+  - scare
+  - scares
+  - scared
+  - scaring
+  route: compound
+  target_id: CMP:3b516d312d103e8fdf372983
+  sense_key: caused_felt_fear
+  definition: A cause productively brings about the bound experiencer's consciously
+    felt fear. The exact fear dependency supplies that same experiencer's felt orientation
+    toward perceived threat, without asserting real danger. ORI:211 supplies the operative
+    dependence of this fear on the cause's contribution; this explicit convention
+    makes that contribution causally productive rather than merely correlated or a
+    necessary background. The cause need not be the feared object, a conscious agent,
+    intentional or dangerous. No direct contact, mechanism, intensity, avoidance behavior
+    or duration is asserted. The causal contribution and felt result remain together
+    inside the event's ordered scopes.
   fidelity: high
   controlled_input_allowed: false
   authority_layer: english_sense_index
@@ -21496,7 +21616,7 @@ senses:
   surface_forms:
   - smooth
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: contextual_surface_texture_smooth
   definition: The material bearer's physical surface irregularity in the contextually
     selected surface region and at the selected scale is below the local contextual
@@ -21606,7 +21726,7 @@ senses:
   surface_forms:
   - stop
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: cessation
   definition: Terminate an active occurrence or movement.
   fidelity: high
@@ -21671,7 +21791,7 @@ senses:
   surface_forms:
   - think
   route: gap
-  target_id: 
+  target_id:
   sense_key: generic_cognition
   definition: Engage in cognition not limited to model revision or attention.
   fidelity: high
@@ -21709,7 +21829,7 @@ senses:
   surface_forms:
   - transport
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: caused_target_movement
   definition: Cause a distinct target to move through a route toward a destination.
   fidelity: high
@@ -21721,7 +21841,7 @@ senses:
   surface_forms:
   - 'true'
   route: gap
-  target_id: 
+  target_id:
   sense_key: truth_value
   definition: Satisfying a truth condition.
   fidelity: high
@@ -21926,7 +22046,7 @@ senses:
   surface_forms:
   - wait
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: deferred_action
   definition: Remain without actualizing a pending process until a condition holds.
   fidelity: high
@@ -21955,7 +22075,7 @@ senses:
   surface_forms:
   - water
   route: gap
-  target_id: 
+  target_id:
   sense_key: chemical_substance
   definition: The substance H2O under ordinary reference conditions.
   fidelity: high
@@ -21967,7 +22087,7 @@ senses:
   surface_forms:
   - wide
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: contextual_physical_width_wide
   definition: The material bearer's lateral physical extent along a contextually selected
     transverse axis and section is above the local contextual wide standard. The selected
@@ -22387,7 +22507,7 @@ senses:
   - desires
   - desiring
   route: gap
-  target_id: 
+  target_id:
   sense_key: desire
   definition: A preference or desire for a state, object, or event.
   fidelity: gap
@@ -22403,7 +22523,7 @@ senses:
   - excited
   - pleased
   route: gap
-  target_id: 
+  target_id:
   sense_key: positive_affect
   definition: A positively valenced affective state.
   fidelity: gap
@@ -22419,7 +22539,7 @@ senses:
   - crying
   - lonely
   route: gap
-  target_id: 
+  target_id:
   sense_key: negative_affect
   definition: A negatively valenced affective state characterized by sorrow or low
     mood.
@@ -22436,7 +22556,7 @@ senses:
   - frustrated
   - annoyed
   route: gap
-  target_id: 
+  target_id:
   sense_key: anger_affect
   definition: An affective state of anger, irritation, or frustration.
   fidelity: gap
@@ -22452,7 +22572,7 @@ senses:
   - fearful
   - fear
   route: gap
-  target_id: 
+  target_id:
   sense_key: fear_affect
   definition: An affective state oriented toward perceived threat.
   fidelity: gap
@@ -22470,7 +22590,7 @@ senses:
   - liking
   - affection
   route: gap
-  target_id: 
+  target_id:
   sense_key: affection_or_preference
   definition: Affection for, attachment to, or positive preference toward a target.
   fidelity: gap
@@ -22490,7 +22610,7 @@ senses:
   - dancing
   - danced
   route: gap
-  target_id: 
+  target_id:
   sense_key: recreational_activity
   definition: Activity undertaken primarily for recreation, enjoyment, or social engagement.
   fidelity: gap
@@ -22511,7 +22631,7 @@ senses:
   - drank
   - drunk
   route: gap
-  target_id: 
+  target_id:
   sense_key: ingestion
   definition: Taking nutritive material into a living body.
   fidelity: gap
@@ -22528,7 +22648,7 @@ senses:
   - treat
   - water
   route: gap
-  target_id: 
+  target_id:
   sense_key: nutritive_referent
   definition: A labeled nutritive or hydrating referent whose specific semantics are
     not lexicalized in Era Zero.
@@ -22548,7 +22668,7 @@ senses:
   - bandage
   - brush
   route: gap
-  target_id: 
+  target_id:
   sense_key: game_object_referent
   definition: A labeled game or care object whose specific object class is not lexicalized
     in Era Zero.
@@ -22566,7 +22686,7 @@ senses:
   - stamina
   - focus
   route: gap
-  target_id: 
+  target_id:
   sense_key: game_status_measure
   definition: A game-specific measured status whose scale and unit require an explicit
     measurement schema.
@@ -22581,7 +22701,7 @@ senses:
   - messy
   - filthy
   route: gap
-  target_id: 
+  target_id:
   sense_key: cleanliness_deficit
   definition: A material cleanliness condition below the contextually accepted threshold.
   fidelity: gap
@@ -22595,7 +22715,7 @@ senses:
   - satisfied
   - clean
   route: gap
-  target_id: 
+  target_id:
   sense_key: satisfied_game_status
   definition: A game-specific care measure at or above its contextually accepted threshold.
   fidelity: gap
@@ -22609,7 +22729,7 @@ senses:
   - coder
   - developer
   route: label
-  target_id: 
+  target_id:
   sense_key: labeled_person_occupation
   definition: A person referent preserved by a phonemic label; the occupation is not
     asserted unless separately composed.
@@ -22656,7 +22776,7 @@ senses:
   - maximum
   - minimum
   route: gap
-  target_id: 
+  target_id:
   sense_key: game_measure_level
   definition: A qualitative position on a game-specific measured scale.
   fidelity: gap
@@ -22670,7 +22790,7 @@ senses:
   - let's
   - lets
   route: grammar
-  target_id: 
+  target_id:
   sense_key: permissive_or_cohortative_clause
   definition: A permissive or first-person-group imperative construction requiring
     clause and participant structure.
@@ -22735,7 +22855,7 @@ senses:
   - using
   - used
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: instrumental_use_relation
   definition: An entity participates as the instrument or resource by which a separately
     identified action is performed.
@@ -22749,7 +22869,7 @@ senses:
   - delete
   - deletes
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: requested_information_deletion
   definition: A requested operation whose intended result is that a selected information
     object is no longer retained by the addressed system.
@@ -22767,7 +22887,7 @@ senses:
   - was being deleted
   - were being deleted
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: active_information_deletion
   definition: An ongoing operation whose intended result is that a selected information
     object is no longer retained by the addressed system.
@@ -22785,7 +22905,7 @@ senses:
   - was deleted
   - were deleted
   route: semantic_ir
-  target_id: 
+  target_id:
   sense_key: completed_information_deletion
   definition: A completed operation whose result is that a selected information object
     is no longer retained by the addressed system.

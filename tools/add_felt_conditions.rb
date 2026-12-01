@@ -59,7 +59,7 @@ records.each do |code,key,dependency,title,surface,definition,excludes|
 end
 EraZeroCompoundConventions.validate!(dictionary['entries']);dictionary['entries'].sort_by!{|e|e['compound_id']};dictionary['metadata']['entry_count']=dictionary['entries'].length
 V.write('lexicon/compound_dictionary.yaml',YAML.dump(dictionary));V.write('reviews/gate4b_high_frequency_compounds_scored_candidates.yaml',YAML.dump(reviews))
-V.write('pages/felt_conditions.mjs',"// Generated reviewed surface routes; root definitions and sounds are unchanged.\nexport const FELT_CONDITIONS = #{JSON.pretty_generate(routes)};\n")
+V.write('pages/felt_conditions.mjs',"// Generated reviewed surface routes; root definitions and sounds are unchanged.\nimport {FEAR_CONDITIONS} from './fear_conditions.mjs';\nconst EARLIER_FELT_CONDITIONS = #{JSON.pretty_generate(routes)};\nexport const FELT_CONDITIONS = [...EARLIER_FELT_CONDITIONS,...FEAR_CONDITIONS];\n")
 migration='migrations/felt_conditions_2026_11_04.yaml'
 unless File.exist?(File.join(V::ROOT,migration))
  V.write(migration,YAML.dump({'authority'=>'User-directed translator-completion goal','review'=>'reviews/felt_conditions_foundation.md','before_dictionary_fingerprint'=>before,'previous_compound_ids'=>previous,'added_compounds'=>added,'slot_paths'=>paths,'new_convention_codes'=>(11..17).to_a,'atomic_meanings_changed'=>false,'existing_compound_meanings_changed'=>false}))
