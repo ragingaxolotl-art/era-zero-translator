@@ -4,7 +4,7 @@ Status: **PASS**
 
 - Sound modes: **strict, recognition, learning**
 - Meaning-rich root/compound options: **450**
-- Lexically audited English senses exposed: **662**
+- Lexically audited English senses exposed: **664**
 - Concept-intake probes: **6**
 - Automatic canonical additions: **0**
 - Failures: **0**

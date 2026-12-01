@@ -3,7 +3,7 @@
 - Result: **PASS**
 - Canonical atoms unchanged: **324**
 - Approved compounds unchanged: **126**
-- Existing indexed senses unchanged: **614**
+- Existing indexed senses unchanged: **616**
 - Noncanonical plain-English mappings: **450**
 - Plain labels ranking their intended target first: **450/450**
 - Bare ambiguous “send” auto-resolved: **no**
