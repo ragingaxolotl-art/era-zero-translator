@@ -6,7 +6,7 @@ Status: **PASS**
 - Existing game/story phrases: **69**
 - Lore performance turns: **22**
 - Total audited phrases: **144**
-- Canonical roots / indexed and profile senses: **324 / 655**
+- Canonical roots / indexed and profile senses: **324 / 656**
 - Automatic single-target readings: **1** (not full sentence translations)
 - Phrases with documented gaps: **27**
 - Phrases with unresolved predicates/descriptors: **20**
@@ -123,7 +123,7 @@ These require either a defensible reviewed surface route to an existing meaning,
 | curated / motion | Return home. | movement_to_prior_position | no | return:structural, home:documented_gap | PASS |
 | curated / motion | The storm is coming. | MOV:111 | no | storm:phonemic_label, coming:canonical | PASS |
 | curated / motion | The river is rising. | none | no | river:phonemic_label, rising:unresolved_semantic | PASS |
-| curated / story | Remember the route. | CMP:aa39f8fdd0d04ee37348de05 | no | remember:canonical, route:canonical | PASS |
+| curated / story | Remember the route. | MIN:010 | no | remember:canonical, route:canonical | PASS |
 | curated / story | The route is blocked. | CMP:f9554786959994e2f5fb6e9c | no | route:canonical, blocked:canonical | PASS |
 | curated / story | Warn the others. | LIF:010 | no | warn:unresolved_semantic, others:canonical | PASS |
 | curated / story | The door is open. | none | no | door:phonemic_label, open:unresolved_semantic | PASS |
