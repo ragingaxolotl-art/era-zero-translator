@@ -1,5 +1,5 @@
 import {FEAR_CONDITIONS,CAUSED_FEAR} from './fear_conditions.mjs?v=fear-conditions-1';
-import {reducedTemporalClause,reducedTemporalMeaning} from './reduced_temporal.mjs';
+import {reducedTemporalClause,reducedTemporalMeaning} from './reduced_temporal.mjs?v=reduced-temporal-1';
 import {passiveClause} from './story_passives.mjs?v=fear-conditions-1';
 import {storyTime,timeScopeChoice} from './story_time.mjs?v=ordinary-requirements-1';
 import {ordinaryQuantifiedSubject,quantifiedNegationChoice} from './story_quantifiers.mjs?v=ordinary-quantifiers-1';
