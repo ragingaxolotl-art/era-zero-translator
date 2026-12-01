@@ -46,7 +46,7 @@ Status: **CURRENT**
 | past | 1 | semantic_ir | — |
 | pause | 1 | semantic_ir | — |
 | receive | 2 | atom | CON:111, DAT:110 |
-| remember | 1 | semantic_ir | — |
+| remember | 2 | atom, semantic_ir | MIN:010 |
 | return | 3 | compound, semantic_ir | CMP:0808e01be62b7fac873ee324 |
 | rough | 1 | semantic_ir | — |
 | run | 3 | semantic_ir | — |

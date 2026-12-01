@@ -4,7 +4,7 @@ Status: **PASS — GATE 4C CORE SENSE INDEX CANONICAL; GATE 4D MAY BEGIN**
 
 - Checks passed: **17**
 - Checks failed: **0**
-- Sense records: **607**
+- Sense records: **608**
 - Normalized lemmas: **584**
 - Atom-label senses: **324**
 - Compound-label senses: **124**

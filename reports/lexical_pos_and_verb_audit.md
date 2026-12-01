@@ -3,9 +3,9 @@
 Status: **PASS — COMPLETE NONCANONICAL METADATA LAYER**
 
 - Canonical roots audited: **324/324**
-- Canonical English-index senses audited: **607/607**
+- Canonical English-index senses audited: **608/608**
 - Game/story surface senses audited: **48/48**
-- Verb or verb-phrase senses: **221**
+- Verb or verb-phrase senses: **222**
 - Canonical meanings changed: **0**
 
 ## Design decision
@@ -32,5 +32,5 @@ Existing verbs are consolidated into reviewed senses. An unfamiliar verb is neve
 - `number`: **1**
 - `preposition`: **2**
 - `quantifier`: **1**
-- `verb`: **113**
+- `verb`: **114**
 - `verb_phrase`: **108**
