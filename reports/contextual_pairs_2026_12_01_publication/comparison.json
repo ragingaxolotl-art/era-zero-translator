@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "matching_local_public_exports": 24,
+  "assets": [
+    {
+      "site": "primary",
+      "file": "app.js",
+      "source_revision": "b12f15ff035881584cc192962e494356c42d2906",
+      "sha256": "9579f45408a03b4dbdf9f761926f898ff5199f7067dd2257d417a8562d9c79c6",
+      "matches_source": true
+    },
+    {
+      "site": "primary",
+      "file": "index.html",
+      "source_revision": "b12f15ff035881584cc192962e494356c42d2906",
+      "sha256": "775e41095a07f24518c645f8048f20fd9e08767f165513297193594ed27736e0",
+      "matches_source": true
+    },
+    {
+      "site": "lore",
+      "file": "app.js",
+      "source_revision": "96b41f3656f8d877bce405a5feaa401376907f88",
+      "sha256": "53af228d20c464738261140016166b68334e76cc9f6162518a2226bc2bfaa46b",
+      "matches_source": true
+    },
+    {
+      "site": "lore",
+      "file": "index.html",
+      "source_revision": "96b41f3656f8d877bce405a5feaa401376907f88",
+      "sha256": "8051906e2b3c1ea3b7cdbdac403e4ccea7ceb58eb690aa60e07a56cdd878271c",
+      "matches_source": true
+    }
+  ],
+  "primary": {
+    "source_revision": "b12f15ff035881584cc192962e494356c42d2906",
+    "merge_revision": "8d4744dee8cd98cb616c4bd835b2155326702ee5",
+    "deployment_run": "46695928496",
+    "deployment_conclusion": "success"
+  },
+  "lore": {
+    "source_revision": "96b41f3656f8d877bce405a5feaa401376907f88",
+    "merge_revision": "d1d951dd3746e95c7075c9a9bd50b80714b8a394",
+    "deployment_run": "46696538062",
+    "deployment_conclusion": "success"
+  },
+  "loading_failures_preserved": true,
+  "note": "Two earlier Lore runs timed out during readiness. The first completed zero layouts, the second completed 24 layouts and 24 exports before its last viewport failed to load. A fresh diagnostic became ready without retry. See the observed full run for captured network responses and any recovery; those observations do not establish the causes of earlier timeouts."
+}
