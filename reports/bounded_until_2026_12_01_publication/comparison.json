@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "matching_local_public_exports": 24,
+  "assets": [
+    {
+      "site": "primary",
+      "file": "app.js",
+      "source_revision": "b1778000a493b1e85cdc99c425d974ea23895553",
+      "sha256": "dc15b38798ff5b21c9bf943d21d22aec310f22f202c4fd3c6880b40e53ebf2ba",
+      "matches_source": true
+    },
+    {
+      "site": "primary",
+      "file": "index.html",
+      "source_revision": "b1778000a493b1e85cdc99c425d974ea23895553",
+      "sha256": "dd3453472f3ab68042d671795e0ac7ee2fec208a17dae9fc26267a4defb688af",
+      "matches_source": true
+    },
+    {
+      "site": "lore",
+      "file": "app.js",
+      "source_revision": "799cd620af72b55045a96332a23b5ed63ed33b7e",
+      "sha256": "eaf4d674d47ee7ec80e9b461e538e279516ee8fa9d05bab38320242c678e8722",
+      "matches_source": true
+    },
+    {
+      "site": "lore",
+      "file": "index.html",
+      "source_revision": "799cd620af72b55045a96332a23b5ed63ed33b7e",
+      "sha256": "0f4fc8a48fc087e4d147917994ca376774d8042fdb9a40b563477c40a766787e",
+      "matches_source": true
+    }
+  ],
+  "primary": {
+    "merge_revision": "c98ffddb5d7799c038da170cfc85da9e2ef2c45b",
+    "deployment_run": 46704925235,
+    "deployment_conclusion": "success",
+    "coverage_across_runs": true
+  },
+  "lore": {
+    "merge_revision": "8b166309546099598b6c92004a639f46df9dfb74",
+    "deployment_run": 46705196116,
+    "deployment_conclusion": "success"
+  },
+  "observed_failures": "Initial primary load at 768 returned HTTP 503 for desired_drinking_frames.mjs; initial Lore load at 320 returned HTTP 503 for temperature.mjs. These observations do not explain earlier uninstrumented timeouts. Follow-up functional coverage does not establish reliable cold loading."
+}
