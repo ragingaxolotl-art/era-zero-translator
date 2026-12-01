@@ -6,7 +6,7 @@
   <meta name="description" content="Browser workbench for conservative English-to-Era-Zero translation, clarification, formal notation, SVG, and MIDI export.">
   <title>Era Zero Translator Workbench</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1420'/%3E%3Cpath d='M14 10h36v8H24v10h22v8H24v10h26v8H14z' fill='%2361e1d2'/%3E%3C/svg%3E">
-    <link rel="stylesheet" href="./styles.css?v=1.49.0">
+    <link rel="stylesheet" href="./styles.css?v=1.50.0">
 </head>
 <body>
   <div class="shell">
@@ -301,6 +301,47 @@
     </section>
   </div>
   <div id="toast" role="status" aria-live="polite"></div>
-    <script type="module" src="./app.js?v=1.49.0"></script>
+    <script id="translatorStartupRecovery">// Inline in the browser release so recovery does not need another network file.
+(()=>{
+  const input=document.getElementById('sourceInput');
+  const retry=document.getElementById('retryEngine');
+  const status=document.getElementById('serviceStatus');
+  if(!input||!retry||!status)return;
+  const key='era-zero-startup-draft:'+location.pathname;
+  const historyKey='eraZeroStartupDraft';
+  function historyState(){
+    const value=history.state;
+    if(value!==null&&(typeof value!=='object'||Array.isArray(value)))throw Error('Unsupported history state');
+    return {...value};
+  }
+  try{
+    const draft=sessionStorage.getItem(key);
+    if(draft!==null){if(!input.value)input.value=draft;sessionStorage.removeItem(key);}
+  }catch{}
+  try{
+    const saved=history.state?.[historyKey];
+    if(saved?.path===location.pathname&&typeof saved.text==='string'){
+      if(!input.value)input.value=saved.text;
+      const state=historyState();delete state[historyKey];history.replaceState(state,'');
+    }
+  }catch{}
+  window.addEventListener('error',event=>{
+    if(event.target?.id!=='translatorModule')return;
+    status.textContent='Translator files could not load. Your sentence is still here. Choose Retry loading.';
+    retry.hidden=false;
+    retry.onclick=()=>{
+      let saved=!input.value;
+      if(!saved)try{sessionStorage.setItem(key,input.value);saved=true;}catch{}
+      if(!saved)try{
+        history.replaceState({...historyState(),[historyKey]:{path:location.pathname,text:input.value}},'');
+        saved=true;
+      }catch{}
+      if(saved)location.reload();
+      else status.textContent='This browser cannot retain the sentence during a reload. Copy your sentence, then reload this page. Your text is still here.';
+    };
+  },true);
+})();
+</script>
+<script id="translatorModule" type="module" src="./app.js?v=1.50.0"></script>
 </body>
 </html>

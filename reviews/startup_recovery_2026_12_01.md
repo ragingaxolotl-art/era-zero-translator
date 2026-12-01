@@ -1,0 +1,9 @@
+# Preserve the sentence when a browser module cannot load
+
+Public verification of the width release encountered HTTP 503 responses for delivery_decoder.mjs on the primary site and reference_properties.mjs on Lore. Both pages remained at Checking engine with Translate disabled. Those requests fail before app.js installs the existing dictionary-loading retry, so the page needs a recovery path that does not depend on another downloaded module.
+
+The browser builder inlines a small recovery script before the entry module. It handles that module's load-error event, displays a plain-language failure message and exposes Retry loading. Retrying preserves the sentence in session storage before a document reload. If session storage is unavailable, it uses a namespaced history-state field while preserving unrelated state. Restoration is scoped to this page and consumed once; a newer existing input wins. If both stores are unavailable and text is present, the page keeps the text and asks the reader to copy it before a manual reload. It does not silently discard a draft or transmit it elsewhere.
+
+The ordinary data-loading retry remains in place and must still work without a document reload. The initial readiness barrier remains disabled until the actual app and dictionary are ready. This changes startup recovery only: vocabulary, participants, compounds, grammar, musical frames and sounds are inherited unchanged from the parent release.
+
+Validation must inject an actual failed module response, use the visible Retry control, preserve the exact typed sentence, translate it and independently recover both exported arrangements. Cover three viewport sizes and the history fallback. Unit checks cover storage denial, one-time restoration, page isolation and unrelated history state. These are Chromium and controlled-failure checks, not proof that the hosting service never fails or that a physical mobile device was tested.
