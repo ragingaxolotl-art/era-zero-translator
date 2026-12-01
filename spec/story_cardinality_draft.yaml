@@ -1,0 +1,45 @@
+profile: EZ-STORY-CARDINALITY-1
+status: draft
+version: 0.1.0
+container: EZ-STORY-1
+reused_music_frames: EZCOUNT-MUSIC-1
+new_sound_codes: []
+meaning: Count members of the contextual noun class satisfying the scoped unary predicate.
+scope:
+  single_assertion: true
+  entities: 1
+  events: 1
+  event_roles: 1
+  relations: 0
+  class_reference_mode: nominal_class
+  class_plural_flag: true
+  class_flag_is_population_size: false
+wire:
+  event_body: counted_quantifier
+  counted_quantifier_children:
+    - canonical_decimal_digits
+    - counted_restriction
+    - counted_predicate
+  counted_restriction_children:
+    - story_class_entity_index
+  counted_predicate: Existing ordered predicate scopes, reviewed unary word sound and its role binding.
+  role_binding: counted_reference_0
+  entity_index: 0
+  binding_depth: 0
+  outer_negation: Negates the entire count.
+  predicate_negation: Remains inside counted_predicate and counts members satisfying the negative predicate.
+  canonical_decimal: No leading zeros except the value zero; at most 1024 digits.
+quantifiers:
+  - exact
+  - at_least
+  - at_most
+runtime: The lexical 0/1/2 ending is independent of cardinality, truth, tense and group size.
+reject:
+  - A nominal count without bound predicate membership.
+  - Missing or mismatched class entity, binder depth or role.
+  - Noncanonical count digits or unsupported quantifier fields.
+  - Transitive or internally bound feeling predicates.
+  - Attributed restrictions, maintained conditions, private predicates or alternative arguments.
+  - Questions, linked clauses or references outside the counted domain.
+  - Aliasing a contextual pair expressed by both to an exact count.
+evidence: reviews/counted_story_2026_12_01.md
