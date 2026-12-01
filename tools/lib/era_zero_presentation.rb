@@ -337,8 +337,8 @@ module EraZeroPresentation
     relative = [0, aspect[2] == "open" ? -22 : 22, ASPECTS.index(aspect[1]), 0] if aspect
     contextual = marker.match(/\Acontextual_(hot|cold|heavy|light|bright|dim|rough|smooth|wide|narrow)_(open|close)\z/)
     relative = [0, contextual[2] == "open" ? -26 : 26, EraZeroContextualStandards::NORMS.fetch(contextual[1])[2], 0] if contextual
-    property = marker.match(/\Aproperty_(mass|thermodynamic_temperature|luminance)_(equal|greater_than|less_than|at_least|at_most|not_equal)_(open|close)\z/)
-    relative = [0, property[3] == "open" ? -18 : 18, {"mass"=>1,"thermodynamic_temperature"=>2,"luminance"=>3}.fetch(property[1]), PROPERTY_COMPARISONS.index(property[2]), 0] if property
+    property = marker.match(/\Aproperty_(mass|thermodynamic_temperature|luminance|physical_width)_(equal|greater_than|less_than|at_least|at_most|not_equal)_(open|close)\z/)
+    relative = [0, property[3] == "open" ? -18 : 18, {"mass"=>1,"thermodynamic_temperature"=>2,"luminance"=>3,"physical_width"=>4}.fetch(property[1]), PROPERTY_COMPARISONS.index(property[2]), 0] if property
     comparison = marker.match(/\Ameasure_compare_(greater_than|less_than|at_least|at_most|not_equal)_(open|close)\z/)
     relative = [0, comparison[2] == "open" ? -17 : 17, MEASURE_COMPARISONS.index(comparison[1]) + 1, 0] if comparison
     relative = [0, -13, -1, 0] if marker == "measurement_open"

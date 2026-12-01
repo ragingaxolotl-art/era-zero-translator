@@ -3,7 +3,7 @@
 Status: **PASS — COMPLETE NONCANONICAL METADATA LAYER**
 
 - Canonical roots audited: **324/324**
-- Canonical English-index senses audited: **614/614**
+- Canonical English-index senses audited: **616/616**
 - Game/story surface senses audited: **48/48**
 - Verb or verb-phrase senses: **224**
 - Canonical meanings changed: **0**
@@ -22,7 +22,7 @@ Existing verbs are consolidated into reviewed senses. An unfamiliar verb is neve
 
 ## POS counts
 
-- `adjective`: **53**
+- `adjective`: **55**
 - `adverb`: **2**
 - `conjunction`: **3**
 - `grammar`: **1**

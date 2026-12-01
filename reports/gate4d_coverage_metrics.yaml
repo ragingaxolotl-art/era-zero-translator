@@ -4,11 +4,11 @@ metadata:
   version: 1.0.0
   status: canonical_measurement_release
   benchmark: Gate 4C exact canonical labels plus reviewed high-frequency senses
-  sense_index_fingerprint: 54258c70bf61b6665ae7e01b9fb51b777b9a11cb180d81b83e9b6ee4a433bfe0
+  sense_index_fingerprint: 80d5828ce65310f5914517f0654e33d0d006f6b5f18a254d7d76b00eb22a7244
   translator_started: false
 inventory:
-  total_senses: 614
-  total_lemmas: 590
+  total_senses: 616
+  total_lemmas: 592
   canonical_atom_targets: 324
   canonical_compound_targets: 126
   reviewed_high_frequency_senses: 84
@@ -16,9 +16,9 @@ route_coverage:
   direct_atom: 360
   direct_compound: 197
   future_grammar: 8
-  future_semantic_ir: 38
+  future_semantic_ir: 40
   unsupported_gap: 11
-  direct_lexical_percent: 90.72
+  direct_lexical_percent: 90.42
   structurally_routed_percent: 98.21
   explicit_gap_percent: 1.79
 high_frequency_benchmark:
@@ -33,8 +33,8 @@ high_frequency_benchmark:
   eventual_structural_percent: 86.9
   gap_percent: 13.1
 ambiguity:
-  lemmas_requiring_disambiguation: 57
-  lemma_ambiguity_percent: 9.66
+  lemmas_requiring_disambiguation: 59
+  lemma_ambiguity_percent: 9.97
   lemmas_with_multiple_direct_targets:
   - change
   - close
@@ -195,6 +195,8 @@ semantic_ir_dependencies:
   - cause_target_displacement
 - - narrow
   - contextual_physical_width_narrow
+- - narrower
+  - physical_physical_width_less_than_comparative
 - - past
   - reference_time_before_now
 - - pause
@@ -223,3 +225,5 @@ semantic_ir_dependencies:
   - deferred_action
 - - wide
   - contextual_physical_width_wide
+- - wider
+  - physical_physical_width_greater_than_comparative
