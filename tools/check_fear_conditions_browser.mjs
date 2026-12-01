@@ -50,7 +50,10 @@ try{
     await translate(page,item.text);
     for(const choice of item.choices){assert.equal(await add(page).count(),0);await layout(page,width);await page.getByRole('button',{name:choice,exact:true}).click();}
     await add(page).waitFor({state:'visible',timeout:30000});await layout(page,width);
-    assert.equal(await page.locator('#sourceInput').inputValue(),item.text);assert.deepEqual(errors,[]);report.layouts.push({width,text:item.text,status:'pass'});
+    assert.equal(await page.locator('#sourceInput').inputValue(),item.text);assert.deepEqual(errors,[]);
+    const explanation=await page.locator('#candidateList details.meaning-explanation').textContent();
+    assert(!explanation.includes(fear)&&!explanation.includes(caused),'The whole-sentence explanation needs readable feeling labels.');
+    report.layouts.push({width,text:item.text,status:'pass'});
     if(width===390){
      await add(page).click();let first,melodyTicks;
      for(const arrangement of ['melody','chords']){

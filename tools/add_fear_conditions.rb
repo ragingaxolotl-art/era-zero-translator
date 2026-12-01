@@ -8,6 +8,7 @@ migration = 'migrations/fear_conditions_2026_12_01.yaml'
 dictionary = V.load_yaml('lexicon/compound_dictionary.yaml')
 index = V.load_yaml('lexicon/english_sense_index.yaml')
 reviews = V.load_yaml('reviews/gate4b_high_frequency_compounds_scored_candidates.yaml')
+everyday = JSON.parse(File.read(File.join(V::ROOT,'lexicon/everyday_choices.json')))
 prior = {'atomic_inventory_fingerprint'=>V.fingerprint(V.load_yaml('lexicon/all_atoms.yaml').fetch('atoms')),
   'compound_inventory_fingerprint'=>V.fingerprint(dictionary.fetch('entries')),
   'preserved_compound_ids'=>dictionary.fetch('entries').map { |e| e.fetch('compound_id') },
@@ -43,6 +44,9 @@ records.each do |r|
       'Time, scope, grammatical negation, speech act, experiential quality and runtime 0/1/2 remain independent.'],
     'conventional_meaning'=>convention}
   digest=V.fingerprint(payload);id="CMP:#{digest[0,24]}";added[r[:key]]=id
+  label=r[:code]==92 ? 'Feels fear toward a perceived threat; real danger is not asserted' : 'Brings about the experiencer\'s felt fear; the cause need not be dangerous'
+  abort 'Existing everyday fear label differs' if everyday.key?(id) && everyday[id]!=label
+  everyday[id]=label
   entry=payload.merge('compound_id'=>id,'content_digest'=>digest,'definition_version'=>'1.0.0','status'=>'approved','approval_date'=>'2026-12-01',
     'display_title'=>r[:title],'english_glosses'=>[r[:title]],'invariant_definition'=>r[:definition],
     'boundaries'=>{'includes'=>r[:definition],'excludes'=>r[:excludes].join('; ')},
@@ -76,6 +80,7 @@ dictionary['entries'].sort_by! { |e| e['compound_id'] };dictionary['metadata']['
 index['senses'].sort_by! { |s| [s['lemma'],s['sense_key'],s['sense_id']] }
 V.write('lexicon/compound_dictionary.yaml',YAML.dump(dictionary));V.write('lexicon/english_sense_index.yaml',YAML.dump(index))
 V.write('reviews/gate4b_high_frequency_compounds_scored_candidates.yaml',YAML.dump(reviews))
+V.write('lexicon/everyday_choices.json',JSON.pretty_generate(everyday)+"\n")
 unless File.exist?(File.join(V::ROOT,migration))
   V.write(migration,YAML.dump(prior.merge('authority'=>'User-directed translator-completion goal','review'=>review,'added_compounds'=>added,
     'added_sense_ids'=>senses,'new_convention_codes'=>[92,93],'atomic_meanings_changed'=>false,'existing_compound_meanings_changed'=>false)))
