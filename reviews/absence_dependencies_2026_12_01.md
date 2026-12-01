@@ -1,0 +1,13 @@
+# Presence and absence dependencies — author audit, December 1, 2026
+
+This is a proposed follow-up, not an approved definition or implementation. The frozen audit-55 intention also requires ordinal reference and continuing absence, so adding an English adjective alone will not complete it.
+
+Approved dictionary definitions distinguish persistent existence (ORI:010), current manifestation/change (ORI:011), latent existence (ORI:012), a persistent constituent position (STR:000), an occupied position (STR:001), and a vacant but defined position (STR:002). STR:002 describes the position, not an arbitrary missing constituent. Its address digit 2 is also separate from the runtime ending 2. DAT:000 asserts a retained information object; CON:000 identifies a source endpoint. None is a general absent adjective.
+
+The existing empty-container compound CMP:7e3cdc51fe00e1c61e5e9f12 says none of the relevant physical contents are in that container. It neither identifies an individually missing object nor covers an omitted term in a record. Existing physical-region compounds relate material extent to an interior, exterior or boundary; their definitions explicitly exclude structural membership. The semantic IR member_of edge is member_to_coordination, so its spelling is not evidence of an implemented arbitrary set-membership predicate.
+
+Countermodels for any proposal: an object exists elsewhere while absent here; an information item is stored but omitted from this record; a communicator is offline while physically present; one required term is absent while other terms remain; a constituent slot remains defined but is occupied by the wrong item. These must remain distinguishable from total nonexistence, no stored data, runtime inactivity, empty contents and vacancy.
+
+Audit an explicit bearer/context presence relation and its scoped negation before proposing a new root. If the relevant constituent-position reading fits, reuse STR:000/001/002 with their actual roles; do not broaden them to every absence meaning. If a new convention is necessary, document exactly what it adds to existing compounds and independently sound both bearer and context. Presence, absence, missingness relative to an expectation, and failure to observe are distinct candidates, not interchangeable aliases.
+
+The same audit-55 sentence still needs the second term as an ordinally identified referent and still as continuation of a negative state. Existing positive continuation does not supply that scope. Runtime 0/1/2 must stay independent. This note adds no root, compound or alias and makes no completion claim. Further implementation remains part of the existing user goal, with semantic review and contrast tests.

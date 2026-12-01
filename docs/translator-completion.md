@@ -1,6 +1,6 @@
 # Translator completion work
 
-**Current status, December 1:** the full translator remains unfinished. The [ordered next steps](full-translator-next-steps.md), [contextual pair evidence](../reports/contextual_pairs_2026_12_01.md) and [unchanged-intention replay](../reports/goal_followup_2026_12_01_pairs.md) supersede older status summaries while preserving the history below. The replay verifies 33 intended whole meanings, three appropriately unresolved cases and 22 unsupported meanings. The first two selected priorities remain open. Audit completion is not translator completion.
+**Current status, December 1:** the full translator remains unfinished. The [ordered next steps](full-translator-next-steps.md), [bounded until evidence](../reports/bounded_until_2026_12_01.md) and [unchanged-intention replay](../reports/goal_followup_2026_12_01_until.md) supersede older status summaries while preserving the history below. The replay verifies 34 intended whole meanings, three appropriately unresolved cases and 21 unsupported meanings. The first two selected priorities remain open. Audit completion is not translator completion.
 
 Baseline: `e8a42f842aeb789b3696936a59a2699d328687ab`, October 28, 2026.
 The delivered first-release scope, usage examples, browser verification and remaining limits are recorded in the [first-release guide](first-release-status.md). The implementation notes below retain the history of the work.

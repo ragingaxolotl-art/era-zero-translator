@@ -12,6 +12,8 @@ December 1: **Nora is angry** and **The closed hatch angered Nora** now share a 
 
 December 1: **Both workers waited** and **Both children are angry** now describe the particular pair meant in context. **Not both workers waited** preserves a different negative meaning. If “both … did not” could mean either reading, the translator asks which you intend. See [pair examples and boundaries](../reports/contextual_pairs_2026_12_01.md).
 
+December 1: **Nora kept the hatch closed until Mira arrived** and **Nora waited until Mira arrived** now preserve the interval up to arrival, leaving what happened afterward open. See [until examples and boundaries](../reports/bounded_until_2026_12_01.md).
+
 ## Try a sentence
 
 - Enter “I swim.” Choose whether you mean a recurring practice, an unfolding action, or one narrated episode. The choice affects the performed meaning.
