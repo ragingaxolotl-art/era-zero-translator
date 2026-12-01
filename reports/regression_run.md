@@ -47,14 +47,14 @@ Valid cases: 12; invalid cases: 23; dictionary entries: 0
 
 ```text
 Gate 4B validation: PASS
-Checks passed: 16; checks failed: 0; entries: 124
+Checks passed: 16; checks failed: 0; entries: 126
 ```
 
 ## PASS — validate Gate 4C English concept and sense index
 
 ```text
 Gate 4C validation: PASS
-Checks passed: 17; checks failed: 0; senses: 608; lemmas: 584
+Checks passed: 17; checks failed: 0; senses: 614; lemmas: 590
 ```
 
 ## PASS — validate Gate 4D coverage and ambiguity report
@@ -170,7 +170,7 @@ Ordinary-language corpus: PASS · 144 phrases · 0 failures
 ## PASS — validate complete plain-English discovery and matching layer
 
 ```text
-Plain-English matching: PASS (448/448 labels; 448 complete mappings)
+Plain-English matching: PASS (450/450 labels; 450 complete mappings)
 ```
 
 ## PASS — validate lexical/POS audit and DBA concept-intake workflow

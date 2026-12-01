@@ -27,7 +27,7 @@ const cases=[
  {text:'Nora is still afraid.',predicate:stay,condition:fear,state:1,scopes:[],roles:['bearer'],choices:[continued]},
  {text:'The fearful child frightens Nora.',predicate:caused,state:1,scopes:[],roles:causal,properties:[[fear],[]],choices:[]}
 ];
-const report={timestamp:new Date().toISOString(),site,layouts:[],downloads:[],choices:[],unsupported:[],keyboard:[],staleCleared:[],queueCleared:[]};
+const report={timestamp:new Date().toISOString(),site,layouts:[],downloads:[],choices:[],unsupported:[],wordGaps:[],keyboard:[],staleCleared:[],queueCleared:[]};
 const browser=await chromium.launch({headless:true,...(process.env.DBA_CHROME?{executablePath:process.env.DBA_CHROME}:{})});
 const add=page=>page.getByRole('button',{name:'Add to song',exact:true}).filter({visible:true});
 async function translate(page,text){
@@ -79,6 +79,14 @@ try{
    for(const text of ['Nora is afraid of the storm.','Nora is very afraid.','Nora scares Mira away.','Every worker frightens a child.','Nora is glimmerwise.']){
     await translate(page,text);assert.equal(await add(page).count(),0);report.unsupported.push({width,text,status:'pass'});
    }
+   for(const word of ['scared','frightened']){
+    const text='I am '+word+'.';await translate(page,text);assert.equal(await add(page).count(),0);
+    await page.locator('#phraseCoverage details.partial-word-details > summary').click();
+    const card=page.locator('.phrase-term').filter({has:page.getByRole('combobox',{name:'Meaning match for '+word,exact:true})});
+    assert((await card.textContent()).includes('documented vocabulary gap'),text);
+    assert((await card.locator('select option:checked').textContent()).includes('A meaning still missing from the dictionary'),text);
+    report.wordGaps.push({width,text,status:'pass'});
+   }
    await translate(page,'Nora must not be afraid.');assert.equal(await add(page).count(),0);
    await page.getByRole('button',{name:duty,exact:true}).focus();await page.keyboard.press('Enter');await add(page).waitFor();
    const disclosure=page.locator('#candidateList details.meaning-explanation');assert.equal(await disclosure.evaluate(e=>e.open),false);
@@ -88,4 +96,4 @@ try{
  }
  report.status='pass';
 }catch(error){report.status='fail';report.error=error.stack;throw error;}
-finally{await browser.close();await fs.writeFile(output,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({site,status:report.status,layouts:report.layouts.length,downloads:report.downloads.length,choices:report.choices.length,unsupported:report.unsupported.length,keyboard:report.keyboard.length,staleCleared:report.staleCleared.length,queueCleared:report.queueCleared.length,error:report.error}));}
+finally{await browser.close();await fs.writeFile(output,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({site,status:report.status,layouts:report.layouts.length,downloads:report.downloads.length,choices:report.choices.length,unsupported:report.unsupported.length,wordGaps:report.wordGaps.length,keyboard:report.keyboard.length,staleCleared:report.staleCleared.length,queueCleared:report.queueCleared.length,error:report.error}));}
