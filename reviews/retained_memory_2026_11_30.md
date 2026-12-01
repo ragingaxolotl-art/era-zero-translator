@@ -1,0 +1,9 @@
+# Remembering as retained representation
+
+The frozen audit's program remembers a route by retaining its mental representation. The existing remember/recall route instead brings a previously latent representation into manifest cognition. That transition must remain available and distinct.
+
+Canonical MIN:010 already means a mental representation of a distinct target that persists across cognitive episodes. Its existing experiencer/target frame preserves whose representation it is and what it represents. Reuse that exact definition; add no root, compound, sound code or runtime meaning. The English form alone does not choose between retention and retrieval. A whole-sentence choice names both readings; choosing another meaning leaves the sentence unresolved. Recall retains its existing retrieval meaning and does not acquire a retention alias.
+
+This reading does not establish truth, accuracy, present awareness, learning, a past retrieval event, remembering to act, or mere file storage. A self-representation would require the separately defined self root, so identical experiencer/target bindings remain inadmissible here. A program can be the experiencer in this fictional language without a gender requirement. Past/future, negation, possibility, ability, obligation and runtime remain separate from the stable lexical address.
+
+The route must generalize across participants, inflections, references and supported clause combinations. Existing retrieval performances must remain byte-identical after their earlier explicit choice. Independent MIDI decoding must recover MIN:010, both participants, ordered scopes and runtime from either arrangement. Both readings must remain distinguishable. This is an author semantic review under the existing completion authorization, not independent linguistic validation or evidence of unrestricted translation or recorded-audio decoding.

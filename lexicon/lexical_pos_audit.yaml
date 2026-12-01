@@ -5,9 +5,9 @@ metadata:
   status: noncanonical_metadata_complete
   canonical_semantic_changes: 0
   root_count: 324
-  indexed_sense_count: 607
+  indexed_sense_count: 608
   game_story_surface_sense_count: 48
-  total_audited_senses: 655
+  total_audited_senses: 656
   part_of_speech_counts:
     adjective: 51
     adverb: 2
@@ -19,7 +19,7 @@ metadata:
     number: 1
     preposition: 2
     quantifier: 1
-    verb: 113
+    verb: 114
     verb_phrase: 108
   policy: English senses carry parts of speech; Era Zero roots retain address-derived
     semantic affordances and may support more than one English syntactic realization.
@@ -3537,6 +3537,7 @@ roots:
       of speech belongs to each English sense.
   indexed_english_sense_ids:
   - ENS:7a7a779150abda10b3747adb
+  - ENS:b3f0287ae93a921ac60b3fe7
   - ENS:cd5a45360699eca0110e5827
   ordinary_language_tags:
   - mind
@@ -3555,6 +3556,10 @@ roots:
   - kept
   - know
   - persistent target representation
+  - remember
+  - remembers
+  - remembered
+  - remembering
   - representation
   search_phrases:
   - persistent target representation
@@ -20928,6 +20933,22 @@ senses:
   target_id: 
   sense_key: manifest_latent_representation
   definition: Bring a previously latent representation into manifest cognition.
+  fidelity: high
+  controlled_input_allowed: false
+  authority_layer: english_sense_index
+- sense_id: ENS:b3f0287ae93a921ac60b3fe7
+  lemma: remember
+  part_of_speech: verb
+  surface_forms:
+  - remember
+  - remembers
+  - remembered
+  - remembering
+  route: atom
+  target_id: MIN:010
+  sense_key: retained_mental_representation
+  definition: A mental representation of a distinct target that persists across cognitive
+    episodes.
   fidelity: high
   controlled_input_allowed: false
   authority_layer: english_sense_index

@@ -3,7 +3,7 @@ metadata:
   title: Era Zero Gate 4C English Concept and Sense Index
   version: 1.0.0
   status: canonical_core_release
-  sense_count: 607
+  sense_count: 608
   lemma_count: 584
   canonical_atom_senses: 324
   canonical_compound_senses: 124
@@ -10145,6 +10145,32 @@ senses:
   confidence: high
   controlled_input_allowed: false
   provenance: Gate 4C reviewed routing
+- lemma: remember
+  part_of_speech: verb
+  sense_key: retained_mental_representation
+  route: atom
+  target_id: MIN:010
+  definition: A mental representation of a distinct target that persists across cognitive
+    episodes.
+  sense_id: ENS:b3f0287ae93a921ac60b3fe7
+  display_form: remember
+  surface_forms:
+  - remember
+  - remembers
+  - remembered
+  - remembering
+  selection_cues:
+  - Retain a mental representation across cognitive episodes
+  - The program remembers the route.
+  excluded_readings:
+  - Bringing a latent representation back to mind
+  - Truth or accuracy of the representation
+  - Remembering to perform a future action
+  - External data retention without a mental representation
+  - A representation of the cognizer itself
+  confidence: high
+  controlled_input_allowed: false
+  provenance: reviews/retained_memory_2026_11_30.md
 - lemma: reopen
   part_of_speech: verb
   sense_key: restoration_of_passage_after_blockage
@@ -15164,9 +15190,11 @@ lemma_index:
   remember:
     sense_ids:
     - ENS:901babefedfc9e1f7aa95438
+    - ENS:b3f0287ae93a921ac60b3fe7
     requires_disambiguation: true
-    direct_target_count: 0
+    direct_target_count: 1
     routes:
+    - atom
     - semantic_ir
   reopen:
     sense_ids:
